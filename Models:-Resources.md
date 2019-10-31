@@ -66,15 +66,13 @@ const doGet = () => ({
   metadata: {
     name: 'magnetar'
   },
-  modes: [
-    {
-      mode: 'raw',
-      content: (_, resource) => ({
-        content: safeDump(resource),
-        contentType: 'yaml'
-      })
-    }
-  ]
+  modes: [{
+    mode: 'raw',
+    content: (_, resource) => ({
+      content: safeDump(resource),
+      contentType: 'yaml'
+    })
+  }]
 })
 ```
 
