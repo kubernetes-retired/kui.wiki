@@ -1,5 +1,3 @@
-# Plugin Roles
-
 Kui plugins can serve a number of roles:
 
 1. [Add new **Commands**](https://github.com/IBM/kui/wiki/Commands) that take **Arguments**, fetch data, and respond with a [**Resource**](https://github.com/IBM/kui/wiki/Models:-Resources)
