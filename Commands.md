@@ -11,17 +11,17 @@ export default ({ listen }: Commands.Registrar) => {
 If Kui finds a file named `plugin.js` in either the top level of your plugin, or under `dist/plugin.js`, it will automatically process the default export of this file, and register your command handlers.
 
 ## Command Arguments
-In this simple example, the command handler takes no arguments. In general, commands will! In this second example, we want `hello2 nebula` to respond with the string "hello nebula"
+In this simple example, the command handler takes no arguments. In general, commands will! In this second example, we want `echo nebula` to respond with the string "hello nebula"
 
 ```typescript
-  listen('/hello2', ({ argvNoOptions }) => `hello ${argvNoOptions[1]})
+  listen('/echo', ({ argvNoOptions }) => `hello ${argvNoOptions[1]})
 }
 ```
 
-Or perhaps we want to extract optional arguments, e.g. `hello3 nebula --which orion` should respond with "hello orion nebula"
+Or perhaps we want to extract optional arguments, e.g. `echo2 nebula --which orion` should respond with "hello orion nebula"
 
 ```typescript
-  listen('/hello3', ({ argvNoOptions, parsedOptions }) => `hello ${parsedOptions.maybe || ''} ${argvNoOptions[1]})
+  listen('/echo2', ({ argvNoOptions, parsedOptions }) => `hello ${parsedOptions.maybe || ''} ${argvNoOptions[1]})
 }
 ```
 
