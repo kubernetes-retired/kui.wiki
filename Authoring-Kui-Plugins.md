@@ -41,7 +41,7 @@ Commands may respond with the following data types:
 * strings, as shown in the examples so far
 * pre-rendered HTML
 * a [**Table**](https://github.com/IBM/kui/wiki/Models:-Table) model
-* a **Resource** model
+* a [**Resource**](https://github.com/IBM/kui/wiki/Models:-Resources) model
 
 In all cases except the last, Kui will print the response immediately below the current command prompt -- i.e. it will behave like a normal terminal. If your command responds with a Resource model, Kui will instead open a sidecar and display the resource model in that side panel.
 
