@@ -56,7 +56,7 @@ With this example, if a user enters "kessel run 8", then will see the string res
 
 Commands may respond with the following data types:
 * strings, as shown in the examples so far
-* pre-rendered HTML
+* pre-rendered HTML; in TypeScript, a Kui response can be an `HTMLElement`
 * a [**Table**](https://github.com/IBM/kui/wiki/Models:-Table) model
 * a [**Resource**](https://github.com/IBM/kui/wiki/Models:-Resources) model
 
