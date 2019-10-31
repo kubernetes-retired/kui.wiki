@@ -32,7 +32,7 @@ A Kui command response is the intersection of the resource's metadata and an opt
 type MultiModalResponse<T extends MetadataBearing> = T & View
 ```
 
-The view part of a resource is one or more `Mode`s, and zero or more `Button`s. Modes allow users to switch between orthogonal visual interpretations; each mode will, as of this writing, be rendered as graphical tab. Buttons allow users to request operations against that resource.
+The view part of a resource is one or more `Mode`, and zero or more `Button`. Modes allow users to switch between orthogonal visual interpretations; each mode will, as of this writing, be rendered as graphical tab. Buttons allow users to request operations against that resource.
 
 ```typescript
 interface View {
@@ -54,7 +54,7 @@ Let's update the above example, extending a bare Resource to a MultiModalRespons
 listen('/get', () => ({
   kind: 'neutron',
   metadata: {
-    name: 'magentar'
+    name: 'magnetar'
   },
   modes: [
   ]
