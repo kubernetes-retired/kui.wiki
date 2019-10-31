@@ -16,12 +16,7 @@ interface MetadataBearing {
 
 For example, a command might return a Kubernetes-like resource model:
 ```typescript
-listen('/get', () => ({
-  kind: 'neutron',
-  metadata: {
-    name: 'magnetar'
-  }
-}))
+listen('/get', () => ({ kind: 'neutron', metadata: { name: 'magnetar' }}))
 ```
 
 Such a response, on its own, is consumable by other commands, but does not have an associated view. That is, Kui does not know how to view random data structures; it needs some help from plugin developers as to the way to cast a resource model into a view.
@@ -31,7 +26,8 @@ Such a response, on its own, is consumable by other commands, but does not have 
 A Kui command response can be the intersection of the resource's metadata with an optional specification of how to present that resource. Kui terms this intersection as a "multi-modal response", because the response offers both a resource model and one or more "modes" of viewing that resource:
 
 ```typescript
-// a response is some type of metadata-bearing resource, optionally combined with views over it
+// a response is some type of metadata-bearing resource,
+// optionally combined with views over it
 type MultiModalResponse<T extends MetadataBearing> = T & View<T>
 ```
 
