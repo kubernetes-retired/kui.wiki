@@ -1,6 +1,8 @@
-Kui commands may respond with a model that represents a Resource. Kui adopts the resource schema of Kubernetes for its base resource form:
+Kui commands may respond with a model that represents a Resource. Optionally, commands can offer a set of Views over this resource.
 
 ## Resource
+
+Kui adopts the resource schema of Kubernetes for its base resource form:
 
 ```typescript
 interface MetadataBearing {
