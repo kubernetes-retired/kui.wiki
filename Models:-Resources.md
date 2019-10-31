@@ -78,4 +78,4 @@ const doGet = () => ({
 
 In this example, we have one mode that dumps the resource to a YAML-formatted string, and tells Kui to interpret that string as 'yaml'.
 
-It is also possible to provide the mapping from resources to modes separately. In Kui, a plugin can register this mapping at initialization time. Then, commands need only return resource models, and Kui will automatically associate the anticipated view modes when command responses. Kui terms this [Decoration](https://github.com/IBM/kui/wiki/Decorating-Resources).
+It is also possible to provide the mapping from resources to modes separately. In Kui, a plugin can register this mapping at initialization time. Then, commands need only return resource models, and Kui will automatically associate the anticipated view modes with command responses. Kui terms this [Decoration](https://github.com/IBM/kui/wiki/Decorating-Resources).
