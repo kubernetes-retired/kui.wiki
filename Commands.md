@@ -20,7 +20,9 @@ listen('/echo', ({ argvNoOptions }) => `hello ${argvNoOptions[1]})
 Or perhaps we want to extract optional arguments, e.g. `echo2 nebula --which orion` should respond with "hello orion nebula"
 
 ```typescript
-listen('/echo2', ({ argvNoOptions, parsedOptions }) => `hello ${parsedOptions.maybe || ''} ${argvNoOptions[1]})
+listen('/echo2', ({ argvNoOptions, parsedOptions }) => {
+  return `hello ${parsedOptions.maybe || ''} ${argvNoOptions[1]})
+}
 ```
 
 ## Command Responses
