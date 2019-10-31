@@ -2,7 +2,7 @@
 
 Kui plugins can serve a number of roles:
 
-1. add new **Commands** that take **Arguments**, fetch data, and respond with a **Resource** [Link](#adding-commands)
+1. [add new **Commands**](https://github.com/IBM/kui/wiki/Commands) that take **Arguments**, fetch data, and respond with a [**Resource**](https://github.com/IBM/kui/wiki/Models:-Resources) [Link](#adding-commands)
 2. decorate Resources fetched by other commands (even those in other plugins) [Link](#decorating-resources)
 3. provide APIs to other plugins [Link](#providing-apis)
 
