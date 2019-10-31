@@ -19,7 +19,7 @@ For example, a command might return a Kubernetes-like resource model:
 listen('/get', () => ({
   kind: 'neutron',
   metadata: {
-    name: 'magentar'
+    name: 'magnetar'
   }
 }))
 ```
