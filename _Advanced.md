@@ -1,3 +1,4 @@
+This page covers more advanced topics.
 
 # Providing APIs to other Plugins
 
