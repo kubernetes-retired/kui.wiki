@@ -14,15 +14,13 @@ If Kui finds a file named `plugin.js` in either the top level of your plugin, or
 In this simple example, the command handler takes no arguments. In general, commands will! In this second example, we want `echo nebula` to respond with the string "hello nebula"
 
 ```typescript
-  listen('/echo', ({ argvNoOptions }) => `hello ${argvNoOptions[1]})
-}
+listen('/echo', ({ argvNoOptions }) => `hello ${argvNoOptions[1]})
 ```
 
 Or perhaps we want to extract optional arguments, e.g. `echo2 nebula --which orion` should respond with "hello orion nebula"
 
 ```typescript
-  listen('/echo2', ({ argvNoOptions, parsedOptions }) => `hello ${parsedOptions.maybe || ''} ${argvNoOptions[1]})
-}
+listen('/echo2', ({ argvNoOptions, parsedOptions }) => `hello ${parsedOptions.maybe || ''} ${argvNoOptions[1]})
 ```
 
 ## Command Responses
