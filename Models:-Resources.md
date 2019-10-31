@@ -23,7 +23,7 @@ Such a response, on its own, is consumable by other commands, but does not have 
 
 # Views over Resources
 
-A Kui command response can be the intersection of the resource's metadata with an optional specification of how to present that resource. Kui terms this intersection as a "multi-modal response", because the response offers both a resource model and one or more "modes" of viewing that resource:
+A Kui command response can be the intersection of the resource's metadata with an optional specification of how to present that resource. Kui terms this intersection a "multi-modal response", because it offers both a resource model and one or more "modes" of viewing that resource:
 
 ```typescript
 // a response is some type of metadata-bearing resource,
