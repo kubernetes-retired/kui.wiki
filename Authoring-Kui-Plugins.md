@@ -2,8 +2,4 @@ Kui plugins can serve a number of roles:
 
 1. [Add new **Commands**](https://github.com/IBM/kui/wiki/Commands) that take **Arguments**, fetch data, and respond with a [**Resource**](https://github.com/IBM/kui/wiki/Models:-Resources)
 2. [Decorate](https://github.com/IBM/kui/wiki/View:-Decorations) resources fetched by other commands (even those in other plugins)
-3. provide APIs to other plugins [Link](#providing-apis)
-
-# Providing APIs to other Plugins
-
-In some cases, it is helpful to export a programmatic API for consumption by other plugins. If your plugin defines a `main` field in its package.json, you can, in the normal NodeJS way, export your API.
+3. [Provide APIs](https://github.com/IBM/kui/wiki/_Advanced#APIs) to other plugins
