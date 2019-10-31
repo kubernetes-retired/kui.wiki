@@ -14,16 +14,43 @@ If Kui finds a file named `plugin.js` in either the top level of your plugin, or
 In this simple example, the command handler takes no arguments. In general, commands will! In this second example, we want `echo nebula` to respond with the string "hello nebula"
 
 ```typescript
-listen('/echo', ({ argvNoOptions }) => `hello ${argvNoOptions[1]})
+listen('/star', ({ argvNoOptions }) => `hello ${argvNoOptions[1]})
 ```
 
 Or perhaps we want to extract optional arguments, e.g. `echo2 nebula --which orion` should respond with "hello orion nebula"
 
 ```typescript
 listen('/echo2', ({ argvNoOptions, parsedOptions }) => {
-  return `hello ${parsedOptions.maybe || ''} ${argvNoOptions[1]})
+  return `hello ${parsedOptions.which || ''} ${argvNoOptions[1]})
 }
 ```
+
+### Types for Commands
+
+If you are coding in [TypeScript](https://www.typescriptlang.org), it is helpful to type your command handlers:
+
+```typescript
+import { Commands } from '@kui-shell/core'
+
+interface Options extends Commands.ParsedOptions {
+   parsecs: number
+}
+
+// Commands.Arguments accepts an optional type argument that
+// allows you to define the types of your optional arguments
+function runHandler(args: Commands.Arguments<Options>): Commands.Response {
+  if (args.parsedOptions.parsecs >= 12) {
+    throw new Error('not a valid Kessel run')
+  } else {
+    return 'ok, that is pretty fast'
+  }
+}
+
+export default ({ listen }: Commands.Registrar) => {
+  listen('/kessel/run', runHandler)
+```
+
+With this example, if a user enters "kessel run 8", then will see the string response "ok, that is pretty fast".
 
 ## Command Responses
 
