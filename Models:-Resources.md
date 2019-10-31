@@ -1,0 +1,1 @@
+Kui commands may respond with a Resource model.
