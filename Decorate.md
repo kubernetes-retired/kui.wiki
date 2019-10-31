@@ -1,0 +1,1 @@
+Plugins may decorate resources fetched by commands in the same, or other, plugins.
