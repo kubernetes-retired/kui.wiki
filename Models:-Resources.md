@@ -44,17 +44,38 @@ Each mode is defined by a `Label`, some `Content`, and optional `Traits` for adv
 interface Mode = Label & Content & Traits
 ```
 
+## Supported Content Types
+
+The content offered by a Mode can be one of:
+- string
+- string with a supported textual content type: 'yaml', 'text/markdown', 'text/html'
+- `HTMLElement`
+- a Kui Table model
+- a function that takes the resource model as input and produces one of the above content types
+
 ## Example
 
 Let's update the above example, extending a bare Resource to a MultiModalResponse:
 
 ```typescript
-listen('/get', () => ({
+import { safeDump } from 'js-yaml'
+
+// our command handler
+const doGet = () => ({
   kind: 'neutron',
   metadata: {
     name: 'magnetar'
   },
   modes: [
+    {
+      mode: 'raw',
+      content: (_, resource) => ({
+        content: safeDump(resource),
+        contentType: 'yaml'
+      })
+    }
   ]
-}))
+})
 ```
+
+In this example, we have one mode that dumps the resource to a YAML-formatted string, and tells Kui to interpret that string as 'yaml'.
