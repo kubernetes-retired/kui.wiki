@@ -1,4 +1,4 @@
-Kui allows you to divide your code into **resource-producing logic** versus **view-decorating logic**. This can lead to better code quality, and also allows the two aspects of logic to be hosted by different plugins. Refer [here](https://github.com/IBM/kui/wiki/Resources) for the details of definine resources and views. This section covers how to separate the two.
+Kui allows you to divide your code into **commands that produce resources** versus **view-decorating logic**. This can lead to better code quality, and also allows the two aspects of logic to be hosted by different plugins. Refer [here](https://github.com/IBM/kui/wiki/Resources) for the details on resources and views. This section covers how to separate the two.
 
 In Kui, a plugin can register this mapping at initialization time. If Kui finds a find `preload.js` or `dist/preload.js`, it will invoke the default export of that file, and automatically associate the anticipated view modes with command responses.
 
