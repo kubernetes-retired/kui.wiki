@@ -62,11 +62,24 @@ const myMode: Mode = {
 ## Supported Content Types
 
 The content offered by a Mode can be one of:
-- string
-- string with a supported textual content type: 'yaml', 'text/markdown', 'text/html'
-- `HTMLElement`
-- a Kui [**Table**](https://github.com/IBM/kui/wiki/Tables) model
-- a function that takes the resource model as input and produces one of the above
+```typescript
+type Content<T extends MetadataBearing> = ScalarContent | FunctionThatProducesContent<T>
+
+type ScalarContent = SimpleContent | TypedContent | Table
+
+interface SimpleContent {
+  content: string | HTMLElement
+}
+
+interface TypedContent {
+  content: string
+  contentType?: 'yaml', 'text/markdown', 'text/html'
+}
+
+type FunctionThatProducesContent<T extends MetadataBearing> = (ctx: Tab, resource: T) => ScalarContent
+```
+
+The Kui Table model is defined [here](https://github.com/IBM/kui/wiki/Tables) model.
 
 ## Example
 
