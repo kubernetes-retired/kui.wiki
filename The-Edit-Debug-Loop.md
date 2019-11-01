@@ -23,3 +23,9 @@ npm run watch
 # Step 3: Edit and Reload or Restart
 
 For most changes to source code, a simple reload (Ctrl+R, or Command+R on macOS) of that Kui window suffices to manifest your changes in the running Kui. In some cases, you may need to quit and restart (via `npm start`) the process. For example, if you [register a new command](https://github.com/IBM/kui/wiki/Commands), then a restart will be necessary. If, on the other hand, you only modify the source underlying existing command registrations, a quick reload (after the TypeScript watcher is done recompiling the source) is all that is necessary.
+
+# Example
+
+[Here is the source](https://github.com/kui-shell/plugin-kubectl-boilerplate/blob/master/plugins/plugin-sample/src/modes/hello.ts) to a new view mode that is included in this starter kit. Try editing the `content` field to some other string. Reload the Kui window. Then issue a `kubectl get -o yaml` on any of your Kubernetes resources, e.g. `kubectl get pod myPod -o yaml`. You should see a "demo1" UI tab. If you switch to that tab, you should see your content string.
+
+You may now start having fun, and adding meaningful content. Consult the documentation on [supported content types](https://github.com/IBM/kui/wiki/Resources#supported-content-types) to learn more about what kinds of information you can display in a UI tab.
