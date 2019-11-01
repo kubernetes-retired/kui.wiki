@@ -73,7 +73,7 @@ interface Simple {
 
 interface Typed {
   content: string
-  contentType?: 'yaml', 'text/markdown', 'text/html'
+  contentType: 'yaml', 'text/markdown', 'text/html'
 }
 
 // a function that produces Content
