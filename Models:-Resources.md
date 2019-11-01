@@ -1,4 +1,4 @@
-Kui commands may respond with a model that represents a Resource. For examppe, a command `kubectl get pod myPod` can fetch and return the Kubernetes model for that named resource. Optionally, commands can offer a set of Views over this resource. Continuing the Kubernetes example, one may desire to display a graphical summary of the specification or state of that resource.
+Kui commands may respond with a model that represents a **Resource**. For example, a command `kubectl get pod myPod` can fetch and return the Kubernetes model for that named resource. Optionally, commands can choose to offer a set of **Views** over this resource. Continuing the Kubernetes example, one may desire to display a graphical summary of the specification or state of that resource.
 
 ## Resource Model
 
