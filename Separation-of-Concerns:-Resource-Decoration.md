@@ -8,21 +8,29 @@ A plugin can register modes. A **Mode Registration** is a filter `when`, which i
 
 ## Example
 ```typescript
-import { ResourceWithMetadata } from '@kui-shell/core/api/models'
 import { registerMode } from '@kui-shell/core/api/registrars'
 import { KubeResource, isKubeResource } from '@kui-shell/plugin-kubeui'
 
+/** the magic annotation key */
+const key = 'kubectl.kubernetes.io/last-applied-configuration'
+
 /** the when filter definition */
-function hasLastApplied(resource: ResourceWithMetadata) {
+function hasLastApplied(resource: KubeResource) {
   return isKubeResource(resource) &&
-    resource.metadata.annotations['kubectl.kubernetes.io/last-applied-configuration'] !== undefined
+    resource.metadata.annotations[key] !== undefined
 }
 
 /** the mode definition */
 const lastApplied = {
   mode: 'last applied',
-  content: (_, resource: KubeResource): KubeResource => {
-    return JSON.parse(resource.metadata.annotations['kubectl.kubernetes.io/last-applied-configuration'])
+  content: async (_, resource: KubeResource): Promise<KubeResource> => {
+    // the annotation is stored as a JSON string
+    // but let's present the JSON as yaml
+    const { safeDump } = await import('js-yaml')
+    return {
+      content: safeDump(JSON.parse(resource.metadata.annotations[key]))
+      contentType: 'yaml'
+    }
   }
 }
 
