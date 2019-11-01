@@ -4,4 +4,4 @@ Kui plugins can serve a number of roles:
 2. [Decorate](https://github.com/IBM/kui/wiki/Decorating-Resources) resources fetched by other commands (even those in other plugins)
 3. [Provide APIs](https://github.com/IBM/kui/wiki/_Advanced#providing-apis-to-other-plugins) to other plugins
 
-For those eager to start coding, we recommend starting with a plugin boilerplate repository 👉
+For those eager to start coding, we recommend starting with a plugin starter kit 👉
