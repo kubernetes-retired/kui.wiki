@@ -111,4 +111,4 @@ So far, we have shown how to generate responses that combine Resources and Views
 
 In Kui, a plugin can register this mapping at initialization time. Kui will automatically associate the anticipated view modes with command responses.
 
-*Next Step*: Learn more about [View Decoration](https://github.com/IBM/kui/wiki/Separation-of-Concerns:-Resource-Decoration)
+*Next Step*: Learn more about [Resource Decoration](https://github.com/IBM/kui/wiki/Separation-of-Concerns:-Resource-Decoration)
