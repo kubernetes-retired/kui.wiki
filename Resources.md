@@ -39,7 +39,7 @@ interface View {
 }
 ```
 
-<a name="mode"></a>
+## Modes
 Each mode is defined by a `Label`, some `Content`, and optional `Traits` for advanced use:
 ```typescript
 interface Mode = Label & Content & Traits
