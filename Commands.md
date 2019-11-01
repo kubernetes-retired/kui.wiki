@@ -46,8 +46,7 @@ function runHandler(args: Commands.Arguments<Options>): Commands.Response {
   }
 }
 
-export default ({ listen }: Commands.Registrar) =>
-  listen('/kessel/run', runHandler)
+export default ({ listen }: Commands.Registrar) => listen('/kessel/run', runHandler)
 ```
 
 With this example, if a user enters "kessel run 8", then will see the string response "ok, that is pretty fast".
