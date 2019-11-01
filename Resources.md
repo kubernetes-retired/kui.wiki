@@ -109,4 +109,6 @@ const doGet = () => ({
 
 So far, we have shown how to generate responses that combine Resources and Views. In some cases, this is good enough. Generally, you may find that better code results from separating the two. This separation of code into **resource-producing logic** versus **view-decorating logic**, also allows the two to be hosted by different plugins.
 
-In Kui, a plugin can register this mapping at initialization time. Kui will automatically associate the anticipated view modes with command responses. Kui terms this [Decoration](https://github.com/IBM/kui/wiki/Separation-of-Concerns:-Resource-Decoration).
+In Kui, a plugin can register this mapping at initialization time. Kui will automatically associate the anticipated view modes with command responses.
+
+*Next Step*: Learn more about [View Decoration](https://github.com/IBM/kui/wiki/Separation-of-Concerns:-Resource-Decoration).
