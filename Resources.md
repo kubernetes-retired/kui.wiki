@@ -7,8 +7,7 @@ Kui adopts the resource schema of Kubernetes for its base resource form:
 ```typescript
 interface MetadataBearing {
   kind: string
-  metadata: {
-    name: string
+  metadata: {    name: string
     namespace?: string
   }
 }
@@ -67,7 +66,7 @@ The content offered by a Mode can be one of:
 - string with a supported textual content type: 'yaml', 'text/markdown', 'text/html'
 - `HTMLElement`
 - a Kui [**Table**](https://github.com/IBM/kui/wiki/Tables) model
-- a function that takes the resource model as input and produces one of the above content types
+- a function that takes the resource model as input and produces one of the above
 
 ## Example
 
