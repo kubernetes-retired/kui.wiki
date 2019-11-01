@@ -12,22 +12,25 @@ import { ResourceWithMetadata } from '@kui-shell/core/api/models'
 import { registerMode } from '@kui-shell/core/api/registrars'
 import { KubeResource, isKubeResource } from '@kui-shell/plugin-kubeui'
 
+/** the when filter definition */
 function hasLastApplied(resource: ResourceWithMetadata) {
   return isKubeResource(resource) &&
     resource.metadata.annotations['kubectl.kubernetes.io/last-applied-configuration'] !== undefined
 }
 
-function getLastApplied(_, resource: KubeResource): KubeResource {
-  return JSON.parse(resource.metadata.annotations['kubectl.kubernetes.io/last-applied-configuration'])
+/** the mode definition */
+const lastApplied = {
+  mode: 'last applied',
+  content: (_, resource: KubeResource): KubeResource => {
+    return JSON.parse(resource.metadata.annotations['kubectl.kubernetes.io/last-applied-configuration'])
+  }
 }
 
+/** the default export that registers our mode */
 export default () => {
   registerMode({
-    when: hasLastApplied,
-    mode: {
-      mode: 'last applied',
-      content: getLastApplied
-    }
+    when: hasLastApplied, // <-- the filter part
+    mode: lastApplied
   })
 }
 ```
