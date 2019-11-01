@@ -46,14 +46,14 @@ interface Mode = Label & Content & Traits
 ```
 
 For example:
-```json
+```typescript
 const myMode: Mode = {
   // this is the Label part
-  "mode": "summary",
-  "label": i18n('Summary'),
+  mode: 'summary',
+  label: i18n.t('Summary'),
 
   // this is the Content part
-  "content": "Filler..."
+  content: 'Filler...'
 
   // this is an optional Trait
   order: -1 // <-- place this mode first
