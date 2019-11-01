@@ -13,7 +13,10 @@ We would like to enhance an existing plugin with an additional mode. The [kubeui
 In this example, we will add a view mode that extracts the last applied configuration, an annotation which is stored as JSON, and present it as a YAML-formatted view.
 
 ```typescript
+// here we use the core Kui API:
 import { registerMode } from '@kui-shell/core/api/registrars'
+
+// and here we use the API exported by the kubeui plugin:
 import { KubeResource, isKubeResource } from '@kui-shell/plugin-kubeui'
 
 /** the magic annotation key */
