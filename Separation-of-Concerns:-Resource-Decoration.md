@@ -10,7 +10,7 @@ A plugin can register modes. A **Mode Registration** is a filter `when`, which i
 
 We would like to enhance an existing plugin with an additional mode. The [kubeui plugin](https://github.com/kui-shell/plugin-kubeui) already enhances Kui with commands that fetch Kubernetes resources. It also [exports a programmatic API](https://github.com/IBM/kui/wiki/_Advanced#providing-apis-to-other-plugins) that we can leverage.
 
-In this example, we will add a view mode that extracts the last applied configuration, an annotation which is stored as JSON, and present it as a YAML-formatted view.
+In this example, we will add a view mode that 1) extracts the last applied configuration, an annotation which is stored as JSON, and 2) presents this information as a YAML-formatted view.
 
 ```typescript
 // here we use the core Kui API:
