@@ -19,7 +19,7 @@ For example, a command might return a Kubernetes-like resource model:
 listen('/get', () => ({ kind: 'neutron', metadata: { name: 'magnetar' }}))
 ```
 
-Such a response, on its own, is consumable by other commands, but does not have an associated view. That is, Kui does not know how to give meaningful views over random data structures; it needs some help from plugin developers as to the way to cast a resource model into a view.
+Such a response, on its own, is consumable by other commands, but does not have an associated view. Kui does not know how to give meaningful views over random data structures; it needs some help from plugin developers as to the way to cast a resource model into a view.
 
 # Views over Resources
 
