@@ -46,7 +46,7 @@ function runHandler(args: Commands.Arguments<Options>): Commands.Response {
   }
 }
 
-export default ({ listen }: Commands.Registrar) => {
+export default ({ listen }: Commands.Registrar) =>
   listen('/kessel/run', runHandler)
 ```
 
