@@ -24,14 +24,13 @@ const key = 'kubectl.kubernetes.io/last-applied-configuration'
 
 /** the when filter definition */
 function hasLastApplied(resource: KubeResource) {
-  return isKubeResource(resource) &&
-    resource.metadata.annotations[key] !== undefined
+  return isKubeResource(resource) && resource.metadata.annotations[key] !== undefined
 }
 
 /** the mode definition */
 const lastApplied = {
   mode: 'last applied',
-  content: async (_, resource: KubeResource): Promise<KubeResource> => {
+  content: async (_, resource: KubeResource) => {
     // the annotation is stored as a JSON string
     // but let's present the JSON as yaml
     const { safeDump } = await import('js-yaml')
