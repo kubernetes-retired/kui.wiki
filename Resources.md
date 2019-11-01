@@ -63,7 +63,7 @@ const myMode: Mode = {
 
 The content offered by a Mode is either simple "scalar" content such as strings, a pre-rendered HTML DOM, or a [**Table**](https://github.com/IBM/kui/wiki/Tables); or it is a function that produces such content:
 ```typescript
-type Content<T extends MetadataBearing> = Scalar | ContentProducer<T>
+type Content<R extends MetadataBearing> = Scalar | ContentProducer<R>
 
 type Scalar = Simple | Typed | Table
 
@@ -77,7 +77,7 @@ interface Typed {
 }
 
 // a function that produces Content
-type ContentProducer<T extends MetadataBearing> = (ctx: Tab, resource: T) => Scalar
+type ContentProducer<R extends MetadataBearing> = (ctx: Tab, resource: R) => Scalar
 ```
 
 ## Example
