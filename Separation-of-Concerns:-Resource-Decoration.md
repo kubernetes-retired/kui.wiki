@@ -49,3 +49,5 @@ export default () => {
   })
 }
 ```
+
+*Next Step*: I am ready to start coding! Learn more about [the edit-debug loop](https://github.com/IBM/kui/wiki/The-Edit-Debug-Loop)
