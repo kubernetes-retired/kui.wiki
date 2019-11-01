@@ -31,6 +31,7 @@ A Kui command response can be the intersection of the resource's metadata with a
 // optionally combined with views over it
 type MultiModalResponse<T extends MetadataBearing> = T & View<T>
 ```
+</a>
 
 The view part of a resource is one or more `Mode`, and zero or more `Button`. Modes allow users to switch between orthogonal visual interpretations; each mode will, as of this writing, be rendered as graphical tab. Buttons allow users to request operations against that resource:
 ```typescript
