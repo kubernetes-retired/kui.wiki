@@ -27,8 +27,8 @@ A Kui command response can be the intersection of the resource's metadata with a
 
 <a name="multi-modal-response"></a>
 ```typescript
-// a response is some type of metadata-bearing resource,
-// optionally combined with views over it
+// a command response may be the combination of some type of metadata that
+// describes the resource and views over it
 type MultiModalResponse<T extends MetadataBearing> = T & View<T>
 ```
 
