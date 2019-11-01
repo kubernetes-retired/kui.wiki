@@ -45,6 +45,21 @@ Each mode is defined by a `Label`, some `Content`, and optional `Traits` for adv
 interface Mode = Label & Content & Traits
 ```
 
+For example:
+```json
+const myMode: Mode = {
+  // this is the Label part
+  "mode": "summary",
+  "label": i18n('Summary'),
+
+  // this is the Content part
+  "content": "Filler..."
+
+  // this is an optional Trait
+  order: -1 // <-- place this mode first
+}
+```
+
 ## Supported Content Types
 
 The content offered by a Mode can be one of:
