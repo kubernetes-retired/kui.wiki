@@ -65,7 +65,8 @@ The content offered by a Mode is either simple "scalar" content such as strings,
 ```typescript
 type Content<R extends MetadataBearing> = Scalar | ContentProducer<R>
 
-type Scalar = Simple | Typed | Table
+type ScalarType = Simple | Typed | Table
+type Scalar = ScalarType | PromiseLike<ScalarType>
 
 interface Simple {
   content: string | HTMLElement
