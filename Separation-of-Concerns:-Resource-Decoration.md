@@ -23,19 +23,19 @@ import { KubeResource, isKubeResource } from '@kui-shell/plugin-kubeui'
 const key = 'kubectl.kubernetes.io/last-applied-configuration'
 
 /** the when filter definition */
-function hasLastApplied(resource: KubeResource) {
-  return isKubeResource(resource) && resource.metadata.annotations[key] !== undefined
+function hasLastApplied(r: KubeResource) {
+  return isKubeResource(r) && r.metadata.annotations[key] !== undefined
 }
 
 /** the mode definition */
 const lastApplied = {
   mode: 'last applied',
-  content: async (_, resource: KubeResource) => {
+  content: async (_, { metadata }: KubeResource) => {
     // the annotation is stored as a JSON string
     // but let's present the JSON as yaml
     const { safeDump } = await import('js-yaml')
     return {
-      content: safeDump(JSON.parse(resource.metadata.annotations[key]))
+      content: safeDump(JSON.parse(metadata.annotations[key]))
       contentType: 'yaml'
     }
   }
