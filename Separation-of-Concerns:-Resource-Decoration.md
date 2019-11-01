@@ -7,6 +7,11 @@ In Kui, a plugin can register this mapping at initialization time. If Kui finds 
 A plugin can register modes. A **Mode Registration** is a filter `when`, which identifies the subset of resources that this mode should decorate, and a [**Mode**](https://github.com/IBM/kui/wiki/Resources#modes) definition.
 
 ## Example
+
+We would like to enhance an existing plugin with an additional mode. The [kubeui plugin](https://github.com/kui-shell/plugin-kubeui) already enhances Kui with commands that fetch Kubernetes resources. It also [exports a programmatic API](https://github.com/IBM/kui/wiki/_Advanced#providing-apis-to-other-plugins) that we can leverage.
+
+In this example, we will add a view mode that extracts the last applied configuration, an annotation which is stored as JSON, and present it as a YAML-formatted view.
+
 ```typescript
 import { registerMode } from '@kui-shell/core/api/registrars'
 import { KubeResource, isKubeResource } from '@kui-shell/plugin-kubeui'
@@ -38,7 +43,7 @@ const lastApplied = {
 export default () => {
   registerMode({
     when: hasLastApplied, // <-- the filter part
-    mode: lastApplied
+    mode: lastApplied     // <-- the view part
   })
 }
 ```
