@@ -25,13 +25,12 @@ Such a response, on its own, is consumable by other commands, but does not have 
 
 A Kui command response can be the intersection of the resource's metadata with an optional specification of how to present that resource. Kui terms this intersection a [**MultiModalResponse**](#multi-modal-response), because it offers both a resource model and one or more "modes" of viewing that resource:
 
-<a name="multi-modal-response">
+<a name="multi-modal-response"></a>
 ```typescript
 // a response is some type of metadata-bearing resource,
 // optionally combined with views over it
 type MultiModalResponse<T extends MetadataBearing> = T & View<T>
 ```
-</a>
 
 The view part of a resource is one or more `Mode`, and zero or more `Button`. Modes allow users to switch between orthogonal visual interpretations; each mode will, as of this writing, be rendered as graphical tab. Buttons allow users to request operations against that resource:
 ```typescript
