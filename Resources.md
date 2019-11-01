@@ -61,25 +61,24 @@ const myMode: Mode = {
 
 ## Supported Content Types
 
-The content offered by a Mode can be one of:
+The content offered by a Mode is either simple "scalar" content such as strings, a pre-rendered HTML DOM, or a [**Table**](https://github.com/IBM/kui/wiki/Tables); or it is a function that produces such content:
 ```typescript
-type Content<T extends MetadataBearing> = ScalarContent | FunctionThatProducesContent<T>
+type Content<T extends MetadataBearing> = Scalar | ContentProducer<T>
 
-type ScalarContent = SimpleContent | TypedContent | Table
+type Scalar = Simple | Typed | Table
 
-interface SimpleContent {
+interface Simple {
   content: string | HTMLElement
 }
 
-interface TypedContent {
+interface Typed {
   content: string
   contentType?: 'yaml', 'text/markdown', 'text/html'
 }
 
-type FunctionThatProducesContent<T extends MetadataBearing> = (ctx: Tab, resource: T) => ScalarContent
+// a function that produces Content
+type ContentProducer<T extends MetadataBearing> = (ctx: Tab, resource: T) => Scalar
 ```
-
-The Kui Table model is defined [here](https://github.com/IBM/kui/wiki/Tables) model.
 
 ## Example
 
