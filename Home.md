@@ -15,7 +15,7 @@ as `ls`, and click on the links in the table. Clicking on a JSON or
 YAML file should display the contents in an editor in the sidecar.
 
 # Next Steps
-* Code Structures
+* [Where to put your code?](https://github.com/IBM/kui/wiki/Code-Structure) 
 * [Offer new Commands](https://github.com/IBM/kui/wiki/Commands)
 * [Offer new Visualizations](https://github.com/IBM/kui/wiki/Separation-of-Concerns:-Resource-Decoration)
 * [Building a Distribution](https://github.com/IBM/kui/wiki/Building-a-distribution)
