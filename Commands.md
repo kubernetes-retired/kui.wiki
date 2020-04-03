@@ -8,9 +8,6 @@ export default ({ listen }: Commands.Registrar) => {
 }
 ```
 
-## Command Registration
-If Kui finds a file named `plugin.js` in either the top level of your plugin, or under `dist/plugin.js`, it will automatically process the default export of this file, and register your command handlers.
-
 ## Command Arguments
 In this simple example, the command handler takes no arguments. In general, commands will! In this second example, we want `echo nebula` to respond with the string "hello nebula"
 
