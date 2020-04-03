@@ -1,6 +1,6 @@
 # Getting Started
 
-To get started with developing and extending Kui, first clone and
+This wiki is the main source of documentation for developers developing and extending Kui. To get started, first clone and
 build the code, and initiate a webpack watcher:
 
 ```bash
