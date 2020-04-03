@@ -13,3 +13,12 @@ npm run watch
 To verify your watcher, you can launch an electron client via `npm run open`. You should then be able to issue e.g. filesystem command ssuch
 as `ls`, and click on the links in the table. Clicking on a JSON or
 YAML file should display the contents in an editor in the sidecar.
+
+# Next Steps
+* Code Structures
+* [Offer new Commands](https://github.com/IBM/kui/wiki/Commands)
+* [Offer new Visualizations](https://github.com/IBM/kui/wiki/Separation-of-Concerns:-Resource-Decoration)
+* [Building a Distribution](https://github.com/IBM/kui/wiki/Building-a-distribution)
+
+# Advanced Topic
+* Building an external client
