@@ -8,7 +8,7 @@ export default ({ listen }: Commands.Registrar) => {
 }
 ```
 
-## Register commands
+## Register Commands
 If Kui finds a plugin-xxx/dist/plugin.js, it will automatically process the default export of this file, and register your command handlers.
 ```typescript
 import { Registrar } from '@kui-shell/core'
