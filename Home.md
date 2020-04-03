@@ -16,9 +16,9 @@ YAML file should display the contents in an editor in the sidecar.
 
 # Next Steps
 * [Where to put your code?](https://github.com/IBM/kui/wiki/Code-Structure) 
-* [Offer new Commands](https://github.com/IBM/kui/wiki/Commands)
-* [Offer new Visualizations](https://github.com/IBM/kui/wiki/Separation-of-Concerns:-Resource-Decoration)
-* [Building a Distribution](https://github.com/IBM/kui/wiki/Building-a-distribution)
+* [How to offer new commands?](https://github.com/IBM/kui/wiki/Commands)
+* [How to offer new views?](https://github.com/IBM/kui/wiki/Separation-of-Concerns:-Resource-Decoration)
+* [How to build and deploy a release?](https://github.com/IBM/kui/wiki/Building-a-distribution)
 
 # Advanced Topic
 * Building an external client
