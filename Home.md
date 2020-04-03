@@ -1,5 +1,15 @@
-# Authoring a Kui Plugin
+# Getting Started
 
-For help with writing your own Kui plugin:
+To get started with developing and extending Kui, first clone and
+build the code, and initiate a webpack watcher:
 
-* [APIs and Data Types](https://github.com/IBM/kui/wiki/Authoring-Kui-Plugins)
+```bash
+git clone git@github.com:IBM/kui.git
+export PATH=$PWD/kui/bin:$PATH
+cd kui && npm ci
+npm run watch
+```
+
+To verify your watcher, you can launch an electron client via `npm run open`. You should then be able to issue e.g. filesystem command ssuch
+as `ls`, and click on the links in the table. Clicking on a JSON or
+YAML file should display the contents in an editor in the sidecar.
