@@ -1,5 +1,5 @@
 * [Modify the existing code](#modify-the-existing-code)
-* [Register commands to an existing plugin](#register-commands-to-an-existing-plugin)
+* [Register a new command to an existing plugin](#register-a-new-command-to-an-existing-plugin)
 * [Register a new plugin](#register-a-new-plugin)
 
 
