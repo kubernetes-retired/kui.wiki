@@ -18,6 +18,3 @@ YAML file should display the contents in an editor in the sidecar.
 * [How to offer a new command?](https://github.com/IBM/kui/wiki/Commands)
 * [How to offer a new view?](https://github.com/IBM/kui/wiki/Separation-of-Concerns:-Resource-Decoration)
 * [How to build and deploy a release?](https://github.com/IBM/kui/wiki/Building-a-distribution)
-
-# Advanced Topic
-* Building an external client
