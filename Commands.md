@@ -4,7 +4,7 @@ A plugin may offer a new command structure to users. For example, if you wish fo
 import { Arguments, Registrar } from '@kui-shell/core'
 
 export default (commandTree: Registrar) => {
-  commandTree.listen('/hello/world', () => '😉')
+  commandTree.listen('/hello', () => '😉')
 }
 
 ```
@@ -22,29 +22,46 @@ export default async (commandTree: Registrar) => {
 ```
 
 ## Command Arguments
-In this simple example, the command handler takes no arguments. In general, commands will! In this second example, we want `hello world --kitty` to respond with the emoji 🐱.
+In this simple example, the command handler takes no arguments. In general, commands will! In this second example, we want `hello kitty` to respond with the emoji 🐱.
 
 ```typescript
-import { Arguments, Registrar } from '@kui-shell/core'
+ import { Arguments, Registrar } from '@kui-shell/core'
 
-export default (commandTree: Registrar) => {
-  commandTree.listen('/hello/world', ({ parsedOptions }) => {
-    return parsedOptions.kitty ? '🐱' : '😉'
-  })
-}
+ const doHello = () => (args: Arguments) => {
+   const helloWithAnimal = args.argvNoOptions[1]
+   
+   const emoji = !helloWithAnimal ? '😉'
+    : helloWithAnimal === 'kitty' ? '🐱'
+    : ''
+    
+   return emoji 
+ }
+
+ export default (commandTree: Registrar) => {
+   commandTree.listen('/hello', doHello())
+ }
 
 ```
 
-Or perhaps we want to extract optional arguments, e.g. `hello world --animal kitty` should respond with string 'hello kitty world'.
+Or perhaps we want to extract optional arguments, e.g. `hello --animal kitty` should respond with 🐱, `hello --animal puppy` should respond with 🐶.
 
 ```typescript
 import { Arguments, Registrar } from '@kui-shell/core'
 
-export default (commandTree: Registrar) => {
-  commandTree.listen('/hello/world', ({ argvNoOptions, parsedOptions }) => {
-    return `hello ${parsedOptions.animal || ''} ${argvNoOptions[1]}`
-  })
-}
+const doHello = () => (args: Arguments) => {
+  const helloWithAnimal = args.parsedOptions.animal
+   
+  const emoji = !helloWithAnimal ? '😉'
+    : helloWithAnimal === 'kitty' ? '🐱'
+    : helloWithAnimal === 'puppy' ? '🐶'
+    : ''
+  return emoji 
+ }
+
+ export default (commandTree: Registrar) => {
+  commandTree.listen('/hello', doHello())
+ }
+
 ```
 
 ## Types for Commands
@@ -82,5 +99,43 @@ Commands may respond with the following data types:
 * a [**Resource**](https://github.com/IBM/kui/wiki/Resources) model
 
 In all cases except the last, Kui will print the response immediately below the current command prompt &mdash; i.e. it will behave like a normal terminal. If your command responds with a Resource model, Kui will instead open a sidecar and display the resource model in that side panel.
+
+In this example, we want the command 'hello world --animal dog' shows an emoji 🐶 in sidecar mode.
+
+```typescript
+import { Arguments, Registrar, MultiModalResponse, ParsedOptions } from '@kui-shell/core'
+
+ const dogInSidecar: MultiModalResponse = {
+   metadata: { name: 'puppy' },
+   kind: 'animal',
+   modes: [{
+     mode: 'hello-puppy',
+     label: 'Hello Puppy!',
+     content: '🐶',
+     contentType: 'text/markdown'
+   }]
+ }
+
+ interface Options extends ParsedOptions {
+   animal: string
+   count: number
+ }
+
+ // Arguments accepts an optional type argument that
+ // allows you to define the types of your optional arguments
+ const doHello = () => (args: Arguments<Options>) => {
+   const helloWithAnimal = args.argvNoOptions[1] || args.parsedOptions.animal
+
+   return !helloWithAnimal ? '😉'
+    : helloWithAnimal === 'kitty' ? '🐱'
+    : helloWithAnimal === 'puppy' ? dogInSidecar
+    : ''
+ }
+
+ export default (commandTree: Registrar) => {
+   commandTree.listen('/hello', doHello())
+ }
+
+```
 
 *Next Step*: Learn more about [Resources](https://github.com/IBM/kui/wiki/Resources)
