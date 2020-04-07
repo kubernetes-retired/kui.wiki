@@ -1,6 +1,5 @@
 A plugin may offer a new command structure to users. For example, if you wish for Kui to respond to the command `hello` with the emoji 😉, your plugin can **listen** and respond:
 
-#### **`kui/plugins/plugin-hello/src/commands/hello-world.ts`**
 ```typescript
 import { Arguments, Registrar } from '@kui-shell/core'
 
@@ -13,7 +12,6 @@ export default (commandTree: Registrar) => {
 ## Register Commands
 If Kui finds a plugin-xxx/dist/plugin.js, it will automatically process the default export of this file, and register your command handlers.
 
-#### **`kui/plugins/plugin-hello/src/plugin.ts`**
 ```typescript
 import { Registrar } from '@kui-shell/core'
 import sayHello from './commands/hello-world'
@@ -26,7 +24,6 @@ export default async (commandTree: Registrar) => {
 ## Command Arguments
 In this simple example, the command handler takes no arguments. In general, commands will! In this second example, we want `hello world --kitty` to respond with the emoji 🐱.
 
-#### **`kui/plugins/plugin-hello/src/commands/hello-world.ts`**
 ```typescript
 import { Arguments, Registrar } from '@kui-shell/core'
 
@@ -40,7 +37,6 @@ export default (commandTree: Registrar) => {
 
 Or perhaps we want to extract optional arguments, e.g. `hello world --animal kitty` should respond with string 'hello kitty world'.
 
-#### **`kui/plugins/plugin-hello/src/commands/hello-world.ts`**
 ```typescript
 import { Arguments, Registrar } from '@kui-shell/core'
 
