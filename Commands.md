@@ -1,18 +1,22 @@
-A plugin may offer a new command structure to users. For example, if you wish for Kui to respond to the command `hello` with the string "world", your plugin can **listen** and respond:
+A plugin may offer a new command structure to users. For example, if you wish for Kui to respond to the command `hello` with the emoji 😉, your plugin can **listen** and respond:
 
+#### **`src/commands/hello-world.ts`**
 ```typescript
-import { Commands } from '@kui-shell/core'
+import { Arguments, Registrar } from '@kui-shell/core'
 
-export default ({ listen }: Commands.Registrar) => {
-  listen('/hello', () => 'world')
+export default (commandTree: Registrar) => {
+  commandTree.listen('/hello/world', () => '😉')
 }
+
 ```
 
 ## Register Commands
 If Kui finds a plugin-xxx/dist/plugin.js, it will automatically process the default export of this file, and register your command handlers.
+
+#### **`src/plugin.ts`**
 ```typescript
 import { Registrar } from '@kui-shell/core'
-import sayHello from './new-command'
+import sayHello from './commands/hello-world'
 
 export default async (commandTree: Registrar) => {
   await sayHello(commandTree)
@@ -20,21 +24,34 @@ export default async (commandTree: Registrar) => {
 ```
 
 ## Command Arguments
-In this simple example, the command handler takes no arguments. In general, commands will! In this second example, we want `echo nebula` to respond with the string "hello nebula"
+In this simple example, the command handler takes no arguments. In general, commands will! In this second example, we want `hello world --kitty` to respond with the emoji 🐱.
 
+#### **`src/commands/hello-world.ts`**
 ```typescript
-listen('/echo', ({ argvNoOptions }) => `hello ${argvNoOptions[1]})
+import { Arguments, Registrar } from '@kui-shell/core'
+
+export default (commandTree: Registrar) => {
+  commandTree.listen('/hello/world', ({ parsedOptions }) => {
+    return parsedOptions.kitty ? '🐱' : '😉'
+  })
+}
+
 ```
 
-Or perhaps we want to extract optional arguments, e.g. `echo2 nebula --which orion` should respond with "hello orion nebula"
+Or perhaps we want to extract optional arguments, e.g. `hello world --animal kitty` should respond with string 'hello kitty world'.
 
+#### **`src/commands/hello-world.ts`**
 ```typescript
-listen('/echo2', ({ argvNoOptions, parsedOptions }) => {
-  return `hello ${parsedOptions.which || ''} ${argvNoOptions[1]})
+import { Arguments, Registrar } from '@kui-shell/core'
+
+export default (commandTree: Registrar) => {
+  commandTree.listen('/hello/world', ({ argvNoOptions, parsedOptions }) => {
+    return `hello ${parsedOptions.animal || ''} ${argvNoOptions[1]}`
+  })
 }
 ```
 
-### Types for Commands
+## Types for Commands
 
 If you are coding in [TypeScript](https://www.typescriptlang.org), it is helpful to type your command handlers:
 
