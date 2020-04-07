@@ -138,4 +138,23 @@ import { Arguments, Registrar, MultiModalResponse, ParsedOptions } from '@kui-sh
 
 ```
 
+We can also decorate the sidecar toolbar to have a button that present a 🐱 in repl.
+
+``` typescript
+ export default {
+   when: (resource) => {
+     return resource.kind === 'animal' && resource.metadata.name === 'puppy'
+   },
+   mode: {
+     mode: 'hello-kitty',
+     label: 'Show Cat',
+     kind: 'drilldown' as const,
+     command: () => {
+       return `hello kitty`
+     }
+   }
+ }
+
+```
+
 *Next Step*: Learn more about [Resources](https://github.com/IBM/kui/wiki/Resources)
