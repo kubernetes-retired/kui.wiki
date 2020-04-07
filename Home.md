@@ -19,7 +19,7 @@ There are many ways in which you can enhance Kui, for example:
 
 | Commands        | Sidecar Modes     |
 | :-------------: |:-------------:|
-| <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/hello-in-repl.png" width=200>      |  <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/dog-in-sidecar.png" width=200>  |  <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/status-stripe2.png" width=200>  |
+| <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/hello-in-repl.png">      |  <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/dog-in-sidecar.png">  | 
 | [Decorate command response in Repl](https://github.com/IBM/kui/wiki/Commands) | [Decorate Commands Response with Sidecar Modes](https://github.com/IBM/kui/wiki/Commands#command-responses) | 
 
 # Advanced
