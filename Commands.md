@@ -157,4 +157,7 @@ We can also decorate the sidecar toolbar to have a button that present a 🐱 in
 
 ```
 
-*Next Step*: Learn more about [Resources](https://github.com/IBM/kui/wiki/Resources)
+*Next Step*: 
+- [Enhance Kubectl Plugin with Sidecar Modes](https://github.com/IBM/kui/wiki/Separation-of-Concerns:-Resource-Decoration#example)
+
+- Learn more about [Resources](https://github.com/IBM/kui/wiki/Resources)
