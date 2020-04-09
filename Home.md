@@ -14,13 +14,13 @@ To verify your watcher, you can launch an electron client via `npm run open`. Yo
 as `ls`, and click on the links in the table. Clicking on a JSON or
 YAML file should display the contents in an editor in the sidecar.
 
-# Contributing
-There are many ways in which you can enhance Kui, for example:
+# Approaches for Enhancing Kui
 
-| Commands        | Sidecar Modes     |
-| :-------------: |:-------------:|
-| <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/hello-in-repl.png">      |  <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/dog-in-sidecar.png">  | 
-| [Decorate command response in Repl](https://github.com/IBM/kui/wiki/Commands) | [Decorate Commands Response with Sidecar Modes](https://github.com/IBM/kui/wiki/Commands#command-responses) | 
+| Terminal        | Sidecar      |
+| :-------------: |:-------------------:|
+| <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/hello-cat-dog-terminal.gif" width="300">      | <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/hello-cat-sidecar.jpg" width="300"> |
+| [Terminal-Oriented Commands](Terminal-Oriented-Commands.md) | [Sidecar-Oriented Commands](Sidecar-Oriented-Commands.md) |
+
 
 # Advanced
 [How to build and deploy a release?](https://github.com/IBM/kui/wiki/Building-a-distribution)
