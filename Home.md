@@ -18,7 +18,7 @@ YAML file should display the contents in an editor in the sidecar.
 
 | Terminal        | TopNav Sidecar      |
 | :-------------: |:-------------------:|
-| <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/hello-cat-dog-terminal.gif" width="350">      | <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/sidecat-big.jpg" width="400" > |
+| <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/hello-cat-dog-terminal.gif" width="350">      | <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/sidecat2.jpg" width="400" > |
 
 | Status Stripe        | LeftNav Sidecar      |
 | :-------------: |:-------------------:|
