@@ -16,11 +16,11 @@ YAML file should display the contents in an editor in the sidecar.
 
 # Approaches for Enhancing Kui
 
-| Terminal        | Sidecar      |
+| Terminal        | TopNav Sidecar      |
 | :-------------: |:-------------------:|
 | <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/hello-cat-dog-terminal.gif" width="350">      | <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/sidecat-big.jpg" width="400" > |
 
-| Status Stripe        | Sidecar      |
+| Status Stripe        | LeftNav Sidecar      |
 | :-------------: |:-------------------:|
 | <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/cat-dog-status-stripe1.gif" width="350" >      | <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/catnav.jpg" width="400" > |
 
