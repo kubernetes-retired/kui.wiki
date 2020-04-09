@@ -18,7 +18,7 @@ YAML file should display the contents in an editor in the sidecar.
 
 | Terminal        | Sidecar      |
 | :-------------: |:-------------------:|
-| <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/hello-cat-dog-terminal.gif" width="350">      | <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/sidecat-big.jpg" width="400" > |
+| <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/hello-cat-dog-terminal.gif" width="350">      | <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/sidecat.jpg" width="400" > |
 | [Terminal-Oriented Commands](Terminal-Oriented-Commands.md) | [Sidecar-Oriented Commands](Sidecar-Oriented-Commands.md) |
 
 
