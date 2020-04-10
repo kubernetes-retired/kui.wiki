@@ -1,9 +1,11 @@
-Once you are done with development, you may wish to make production builds. You have two options:
+Once you are done with development, you may wish to make production builds. Production builds have these distinguishing properties compared to running Kui in development mode: 1) a full set of optimizations will have been performed on the source code, thus speeding up page load time; and 2) shrink-wrapped binaries or docker images have been created.
 
-- Build a set of double-clickable [Electron](https://electron.atom.io/) applications
+You have two options for your production targets:
+
+- Double-clickable [Electron](https://electron.atom.io/) applications
 - Build for a hosted (browser-based) application
 
-# Build a set of double-clickable Electron applications
+# I Want to Build Electron applications
 
 [Electron](https://electron.atom.io/) is a framework for developing rich client applications, using browser
 technologies. Electron applications can be built to provide local
