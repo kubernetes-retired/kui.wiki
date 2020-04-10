@@ -30,4 +30,4 @@ When it completes, you should find (at least) three archive files in `dist/elect
 
 # I Want to Build for a Hosted Application Service
 
-You may also offer Kui in a browser-based ("hosted") deployment.
+You may also offer Kui in a browser-based ("hosted") deployment. There are many nuances involved in producing a viable hosted application --- those affecting security being paramount. Thus, this document does not attempt to capture a complete solution. Rather, it will give you pointers and some useful assets that can form the core of *any* hosted deployment of Kui.
