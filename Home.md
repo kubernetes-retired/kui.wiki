@@ -39,4 +39,4 @@ Currently, there are four ways of enhancing Kui:
 
 # Advanced Topics
 
-- [How do I build and deploy a production release?](https://github.com/IBM/kui/wiki/Building-for-Production)
+- [How do I build and deploy a production release?](https://github.com/IBM/kui/wiki/Building-for-Production) You may build and distribute your own version of Kui as either a set of double-clickable platform-local applications, or as a hosted service.
