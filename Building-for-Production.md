@@ -41,7 +41,7 @@ If you have no need for native helper applications (such as `kubectl`, which can
 
 ### Architectural Option 2: Proxied Kui
 
-In most cases, you will have some need for a server-side component. To support this, Kui can run a headless form of itself. The client half of Kui will then proxy a defined subset of command evaluations to that Kui proxy. It does so over a websocket connection that is established on page load (more specifically, in the current architecture, once per Kui tab).
+In most cases, you will have some need for a server-side component. To support this, Kui can run a headless form of itself in a hosted service of your choosing. The client half of Kui will then proxy a defined subset of command evaluations to that Kui proxy. It does so over a websocket connection that is established on page load (more specifically, in the current architecture, once per Kui tab).
 
 ## Scripts to Aid in Building a Hosted Kui
 
