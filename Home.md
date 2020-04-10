@@ -16,14 +16,26 @@ YAML file should display the contents in an editor in the sidecar.
 
 # Approaches for Enhancing Kui
 
-| Terminal        | TopNav Sidecar      |
-| :-------------: |:-------------------:|
-| <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/hello-cat-dog-terminal.gif" width="350">      | <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/sidecat2.jpg" width="400" > |
+Currently, there are four ways of enhancing Kui:
 
-| Status Stripe        | LeftNav Sidecar      |
-| :-------------: |:-------------------:|
-| <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/cat-dog-status-stripe1.gif" width="350" >      | <img src="https://github.com/myan9/kui/blob/wiki/docs/wiki/images/catnav.jpg" width="400" > |
-
+<table align="center">
+    <tr>
+        <td align="left"><img src="https://github.com/myan9/kui/blob/wiki/docs/images/hello-terminal.gif" alt="terminal-oriented commands">
+        <td align="left"> Kui Provides a fully-featured terminal. In response to certain commands, Kui augments the basic ASCII art presented by those commands with graphics.</td>
+    </tr>
+    <tr>
+        <td align="left"><img src="https://github.com/myan9/kui/blob/wiki/docs/images/hello-sidecat.jpg" alt="left-nav-sidecar-oriented commands"></td>
+        <td align="left">Kui presents structural information in a top-nav sidecar. You can piece out and organize information into multiple tabs and navigate between them.</td>
+    </tr>
+    <tr>
+        <td align="left"><img src="https://github.com/myan9/kui/blob/wiki/docs/images/hello-catnav.jpg" alt="left-nav-sidecar-oriented commands"></td>
+        <td align="left">Left-nav sidecar is a variant of the top-nav sidecar. It contains secondary navigation and optimizes for hierarchical information that has different contexts.</td>
+    </tr>
+    <tr>
+        <td align="left"><img src="https://github.com/myan9/kui/blob/wiki/docs/images/hello-status-stripe.gif" alt="status-stripe-widgets"></td>
+        <td align="left">Status stripe at the bottom gives you additional  context-specific indicators and quick access to commands when you need them.</td>
+    </tr>
+</table>
 
 # Advanced
 [How to build and deploy a release?](https://github.com/IBM/kui/wiki/Building-a-distribution)
