@@ -58,3 +58,5 @@ e publish prebuilt docker images to dockerhub ([here](https://hub.docker.com/r/k
 ```sh
 bash <(curl https://raw.githubusercontent.com/IBM/kui/master/packages/proxy/dev.sh)
 ```
+
+That script, `dev.sh` is the same one invoked by [`npx kui-run-cproxy`](https://github.com/IBM/kui/blob/master/packages/proxy/dev.sh).
