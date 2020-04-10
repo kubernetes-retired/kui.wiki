@@ -37,5 +37,6 @@ Currently, there are four ways of enhancing Kui:
     </tr>
 </table>
 
-# Advanced
-[How to build and deploy a release?](https://github.com/IBM/kui/wiki/Building-a-distribution)
+# Advanced Topics
+
+[How to build and deploy a production release?](https://github.com/IBM/kui/wiki/Building-for-Production)
