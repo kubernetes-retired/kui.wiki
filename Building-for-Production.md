@@ -33,6 +33,16 @@ You may also offer Kui in a browser-based ("hosted") deployment. There are many 
 
 ## The Architecture for a Hosted Kui
 
+Kui can run entirely in-browser, or can have a client-server split.
+
+### Architectural Option 1: Serverless Kui
+
+If you have no need for native helper applications (such as `kubectl`, which cannot run in a browser), and your static hosting service supports a sufficient security model, you may opt for the former: a "serverless" Kui. In this architecture, your application operates by serving up the Kui index.html and javascript bundles as static content. Kui includes a Read-Eval-Print loop, which can provide a Terminal experience without the need for a backing [PTY](https://en.wikipedia.org/wiki/Pseudoterminal).
+
+### Architectural Option 2: Proxied Kui
+
+In most cases, you will have some need for a server-side component. To support this, Kui can run a headless form of itself. The client half of Kui will then proxy a defined subset of command evaluations to that Kui proxy. It does so over a websocket connection that is established on page load (more specifically, in the current architecture, once per Kui tab).
+
 ## Scripts to Aid in Building a Hosted Kui
 
 We current have three supporting scripts:
