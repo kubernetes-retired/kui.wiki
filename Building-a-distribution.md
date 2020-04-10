@@ -1,4 +1,4 @@
-Once you are done with development, you may wish to make production builds. Production builds have these distinguishing properties compared to running Kui in development mode: 1) a full set of optimizations will have been performed on the source code, thus speeding up page load time; and 2) shrink-wrapped binaries or docker images have been created.
+Once you are done with development, you may wish to make production builds. Production builds have these distinguishing properties compared to running Kui in development mode: 1) deep optimizations will be performed on the source code, thus speeding up page load time; and 2) shrink-wrapped binaries or docker images will be created.
 
 You have two options for your production targets:
 
