@@ -60,3 +60,7 @@ bash <(curl https://raw.githubusercontent.com/IBM/kui/master/packages/proxy/dev.
 ```
 
 That script, `dev.sh` is the same one invoked by [`npx kui-run-cproxy`](https://github.com/IBM/kui/blob/master/packages/proxy/dev.sh). It is pretty innocuous, acting only as a thin wrapper over a `docker run`. However, please do be careful to use it only for development; note how it injects your KUBECONFIG into the container.
+
+### Current Limitations
+
+1) the `dev.sh` script which launches the container is not set up for container-to-container communication. Thus, if your API servers (e.g. kubernetes) run in other containers on the same machine, the Kui proxy will not be able to contact them. This is not an inherent limitation of Kui, rather a statement about the intentional simplicity of that script.
