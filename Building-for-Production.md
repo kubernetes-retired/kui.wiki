@@ -47,13 +47,13 @@ In most cases, you will have some need for a server-side component. To support t
 
 We current have three supporting scripts:
 
-1) Building the production webpack bundles: [**`npx kui-build-webpack`**](https://github.com/IBM/kui/blob/master/packages/webpack/build.sh). This command will generate the optimized webpack bundles, the index.html, and the optimized css and place them in `dist/webpack`. You may set the environment variable `WEB_COMPRESS=true` if you want to generate `.js.gz` bundles. You may find the webpack configuration [here](https://github.com/IBM/kui/blob/master/packages/webpack/webpack.config.js).
+1) Buildg production webpack bundles: [**`npx kui-build-webpack`**](https://github.com/IBM/kui/blob/master/packages/webpack/build.sh). This command will generate the optimized webpack bundles, the index.html, and the optimized css and place them in `dist/webpack`. You may set the environment variable `WEB_COMPRESS=true` if you want to generate `.js.gz` bundles. You may find the webpack configuration [here](https://github.com/IBM/kui/blob/master/packages/webpack/webpack.config.js).
 
-2) Building a docker image that serves up the bundles: [**`npx kui-build-docker-with-proxy`**](https://github.com/IBM/kui/blob/master/packages/proxy/build.sh). This command will generate a docker image named `kuishell/kui`. This image will include an nginx server that serves the index.html and bundles (with support for serving `.js.gz` files); the nginx server will reverse-proxy to a Kui proxy that runs in the same container. You may find the Dockerfile [here](https://github.com/IBM/kui/blob/master/packages/proxy/Dockerfile).
+2) Build a docker image that serves up the bundles: [**`npx kui-build-docker-with-proxy`**](https://github.com/IBM/kui/blob/master/packages/proxy/build.sh). This command will generate a docker image named `kuishell/kui`. This image will include an nginx server that serves the index.html and bundles (with support for serving `.js.gz` files); the nginx server will reverse-proxy to a Kui proxy that runs in the same container. You may find the Dockerfile [here](https://github.com/IBM/kui/blob/master/packages/proxy/Dockerfile).
 
 3) Start up this docker image: [**`npx kui-run-cproxy`**](https://github.com/IBM/kui/blob/master/packages/proxy/dev.sh). This command will start up the "containerized proxy". Visit http://localhost:9080 to try it out.
 
-e publish prebuilt docker images to dockerhub ([here](https://hub.docker.com/r/kuishell/kui)). Thus, you can try out this last script without having to go through a full build --- if your goal is only to kick the tires:
+We publish prebuilt docker images to dockerhub ([here](https://hub.docker.com/r/kuishell/kui)). Thus, you can try out this last script without having to go through a full build (or even cloning the Kui repo) --- if your goal is only to kick the tires:
 
 ```sh
 bash <(curl https://raw.githubusercontent.com/IBM/kui/master/packages/proxy/dev.sh)
