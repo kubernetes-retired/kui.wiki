@@ -3,9 +3,9 @@ Once you are done with development, you may wish to make production builds. Prod
 You have two options for your production targets:
 
 - Double-clickable [Electron](https://electron.atom.io/) applications
-- Build for a hosted (browser-based) application
+- Hosted (browser-based) applications
 
-# I Want to Build Electron applications
+# I Want to Build Electron double-clickables
 
 [Electron](https://electron.atom.io/) is a framework for developing rich client applications, using browser
 technologies. Electron applications can be built to provide local
@@ -28,6 +28,6 @@ When it completes, you should find (at least) three archive files in `dist/elect
 - How do I change the version displayed to users?
 - How do I update or change the version of Electron used by these builds?
 
-# Build for a hosted (browser-based) application
+# I Want to Build for a Hosted Application Service
 
-Browser deployments are also possible, further extending the reach of Kui.
+You may also offer Kui in a browser-based ("hosted") deployment.
