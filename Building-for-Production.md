@@ -51,4 +51,10 @@ We current have three supporting scripts:
 
 2) Building a docker image that serves up the bundles: **`npx kui-build-docker-with-proxy`**. This command will generate a docker image named `kuishell/kui`. This image will include an nginx server that serves the index.html and bundles (with support for serving `.js.gz` files); the nginx server will reverse-proxy to a Kui proxy that runs in the same container. You may find the Dockerfile [here](https://github.com/IBM/kui/blob/master/packages/proxy/Dockerfile).
 
-3) Start up this docker image: **`npx kui-run-cproxy`**. This command will start up the "containerized proxy". Visit http://localhost:9080 to try it out.
+3) Start up this docker image: [**`npx kui-run-cproxy`**](https://github.com/IBM/kui/blob/master/packages/proxy/dev.sh). This command will start up the "containerized proxy". Visit http://localhost:9080 to try it out.
+
+e publish prebuilt docker images to dockerhub ([here](https://hub.docker.com/r/kuishell/kui)). Thus, you can try out this last script without having to go through a full build --- if your goal is only to kick the tires:
+
+```sh
+bash <(curl https://raw.githubusercontent.com/IBM/kui/master/packages/proxy/dev.sh)
+```
