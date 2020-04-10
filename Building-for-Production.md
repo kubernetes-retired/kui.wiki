@@ -31,3 +31,15 @@ When it completes, you should find (at least) three archive files in `dist/elect
 # I Want to Build for a Hosted Application Service
 
 You may also offer Kui in a browser-based ("hosted") deployment. There are many nuances involved in producing a viable hosted application --- those affecting security being paramount. Thus, this document does not attempt to capture a complete solution. Rather, it will give you pointers and some useful assets that can form the core of *any* hosted deployment of Kui.
+
+## The Architecture for a Hosted Kui
+
+## Scripts to Aid in Building a Hosted Kui
+
+We current have three supporting scripts:
+
+1) Building the production webpack bundles: `npx kui-build-webpack`. This command will generate the optimized webpack bundles, the index.html, and the optimized css and place them in `dist/webpack`. You may set the environment variable `WEB_COMPRESS=true` if you want to generate `.js.gz` bundles.
+
+2) Building a docker image that serves up the bundles: `npx kui-build-docker-with-proxy`. This command will generate a docker image named `kuishell/kui`. This image will include an nginx server that serves the index.html and bundles (with support for serving `.js.gz` files); the nginx server will reverse-proxy to a Kui proxy that runs in the same container.
+
+3) Start up this docker image: `npx kui-run-cproxy`. This command will start up the "containerized proxy" (cproxy). Visit http://localhost:9080 to try it out.
