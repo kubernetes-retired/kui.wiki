@@ -19,12 +19,13 @@ npm run build:electron:all
 
 When it completes, you should find three archive files in `dist/electron` --- one each for Windows, Linux, and MacOS. You may choose to build just for one platform by changing the "all" part to one of "win32", "mac", or "linux". You may also wish, while debugging your production builds, to skip the build step that creates the archives. To do so, set the `NO_INSTALLER=true` environment variable.
 
-**FAQ**
+### FAQ about Electron Client Builds
 
 > Content coming soon
 
 - How can I customize the client, e.g. with my own custom application icon or custom application mame?
 - How do I change the version displayed to users?
+- How do I update or change the version of Electron used by these builds?
 
 # Build for a hosted (browser-based) application
 
