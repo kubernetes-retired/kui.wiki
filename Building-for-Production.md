@@ -2,8 +2,8 @@ Once you are done with development, you may wish to make production builds. Prod
 
 You have two options for your production targets:
 
-- Double-clickable local applications [[1]](#i-want-to-build-electron-double-clickables)
-- Hosted (browser-based) applications [[2]](#i-want-to-build-for-a-hosted-application-service)
+- [[1]](#i-want-to-build-electron-double-clickables) Double-clickable local applications
+- [[2]](#i-want-to-build-for-a-hosted-application-service) Hosted (browser-based) applications
 
 # I Want to Build Electron double-clickables
 
