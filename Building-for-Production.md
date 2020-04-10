@@ -3,7 +3,7 @@ Once you are done with development, you may wish to make production builds. Prod
 You have two options for your production targets:
 
 - Double-clickable [Electron](https://electron.atom.io/) applications [[Jump]](#i-want-to-build-electron-double-clickables)
-- Hosted (browser-based) applications
+- Hosted (browser-based) applications [[Jump]](#i-want-to-build-for-a-hosted-application-service)
 
 # I Want to Build Electron double-clickables
 
