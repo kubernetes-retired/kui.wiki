@@ -1,6 +1,6 @@
 Once you are done with development, you may wish to make production builds. You have two options:
 
-- Build a set of double-clickable Electron applications
+- [Build a set of double-clickable Electron applications](#Build a set of double-clickable Electron applications)
 - Build for a hosted (browser-based) application
 
 # Build a set of double-clickable Electron applications
