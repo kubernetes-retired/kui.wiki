@@ -5,7 +5,7 @@ Once you are done with development, you may wish to make production builds. You 
 
 # Build a set of double-clickable Electron applications
 
-Electron is a framework for developing rich client applications, using browser
+[Electron](https://electron.atom.io/) is a framework for developing rich client applications, using browser
 technologies. Electron applications can be built to provide local
 double-clickable clients on Windows, macOS, and Linux.
 
@@ -18,6 +18,13 @@ npm run build:electron:all
 ```
 
 When it completes, you should find three archive files in `dist/electron` --- one each for Windows, Linux, and MacOS. You may choose to build just for one platform by changing the "all" part to one of "win32", "mac", or "linux". You may also wish, while debugging your production builds, to skip the build step that creates the archives. To do so, set the `NO_INSTALLER=true` environment variable.
+
+**FAQ**
+
+> Content coming soon
+
+- How can I customize the client, e.g. with my own custom application icon or custom application mame?
+- How do I change the version displayed to users?
 
 # Build for a hosted (browser-based) application
 
