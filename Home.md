@@ -1,6 +1,6 @@
 # Getting Started
 
-First clone and build the code, and initiate a watcher. The watcher will recompile and restart any open Kui windows whenever you edit and save source files. This includes changes to TypeScript, CSS, and SCSS source files.
+First clone and build the code, and initiate a watcher. The watcher will recompile and reload any open Kui windows whenever you edit and save source files. This includes changes to TypeScript, CSS, and SCSS source files.
 
 ```sh
 git clone git@github.com:IBM/kui.git
