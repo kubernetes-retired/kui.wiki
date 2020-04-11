@@ -16,21 +16,17 @@ Currently, there are four ways to enhance Kui:
 
 <table align="center">
     <tr>
-        <td align="left" valign="top" width="450px"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-terminal.gif" alt="terminal-oriented commands">
         <td align="left" valign="top"><h4>Option 1: Directing Command Output to the Terminal</h4><p>Kui Provides a fully-featured terminal. In response to certain commands, Kui augments the basic ASCII art presented by those commands with graphics.</p><p><a href="https://github.com/IBM/kui/blob/master/docs/example/plugin-example/src/commands/hello-cat-dog-terminal.ts#L19-L25">Source</a></p></td>
-    </tr>
+        <td align="left" valign="top" width="450px"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-terminal.gif" alt="terminal-oriented commands">    </tr>
     <tr>
-        <td align="left" valign="top" width="450px"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-sidecat.jpg" alt="left-nav-sidecar-oriented commands"></td>
         <td align="left" valign="top"><h4>Option 2: Directing Command Output to the Sidecar</h4><p>Your commands can fetch structured information, organize it into one or more tabs. Kui presents tab-structured content in the <a href="https://github.com/IBM/kui/blob/master/plugins/plugin-client-common/src/components/Sidecar/TopNavSidecar.tsx">TopNavSidecar</a>.</p><p><a href="https://github.com/IBM/kui/blob/master/docs/example/plugin-example/src/commands/hello-sidecat.ts#L20-L35">Source</a></p></td>
-    </tr>
+        <td align="left" valign="top" width="450px"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-sidecat.jpg" alt="left-nav-sidecar-oriented commands"></td>    </tr>
     <tr>
-        <td align="left" valign="top" width="450px"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-catnav.jpg" alt="left-nav-sidecar-oriented commands"></td>
         <td align="left" valign="top"><h4>Option 3: Directing Command Output to the Navigational Sidecar</h4><p>Top tabs are a useful organizing structure, but are limited to one level of organization. The <a href="https://github.com/IBM/kui/blob/master/plugins/plugin-client-common/src/components/Sidecar/LeftNavSidecar.tsx">LeftNavSidecar</a> is a Sidecar variant that optimizes layout for a hierarchical presentation. By default, the LeftNavSidecar presents itself with a narrower sidecar than the TopNavSidecar.</p><p><a href="https://github.com/IBM/kui/blob/master/docs/example/plugin-example/src/commands/hello-catnav.ts#L20-L58">Source</a></p></td>
-    </tr>
+        <td align="left" valign="top" width="450px"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-catnav.jpg" alt="left-nav-sidecar-oriented commands"></td>    </tr>
     <tr>
-        <td align="left" valign="top" width="450px"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-status-stripe.gif" alt="status-stripe-widgets"></td>
         <td align="left" valign="top"><h4>Option 4: Status Stripe Contributions</h4>Status stripe at the bottom gives you additional  context-specific indicators and quick access to commands when you need them.</td>
-    </tr>
+        <td align="left" valign="top" width="450px"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-status-stripe.gif" alt="status-stripe-widgets"></td>    </tr>
 </table>
 
 # Advanced Topics
