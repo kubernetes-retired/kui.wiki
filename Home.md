@@ -1,22 +1,18 @@
 # Getting Started
 
-To get started, first clone and
-build the code, and initiate a webpack watcher:
+First clone and build the code, and initiate a watcher. The watcher will recompile and restart any open Kui windows whenever you edit and save source files. This includes changes to TypeScript, CSS, and SCSS source files.
 
-```bash
+```sh
 git clone git@github.com:IBM/kui.git
-export PATH=$PWD/kui/bin:$PATH
 cd kui && npm ci
 npm run watch
 ```
 
-To verify your watcher, you can launch an electron client via `npm run open`. You should then be able to issue e.g. filesystem command ssuch
-as `ls`, and click on the links in the table. Clicking on a JSON or
-YAML file should display the contents in an editor in the sidecar.
+To verify your installation, try `npm run open`. You should see a Kui window open and present you with a prompt. Issue a command, such as `ls`, and click on the links in the table. Clicking on a JSON or YAML file should display the contents in an editor in the Kui **Sidecar**.
 
 # Approaches for Enhancing Kui
 
-Currently, there are four ways of enhancing Kui:
+Currently, there are four ways to enhance Kui:
 
 <table align="center">
     <tr>
@@ -25,11 +21,11 @@ Currently, there are four ways of enhancing Kui:
     </tr>
     <tr>
         <td align="left" valign="top"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-sidecat.jpg" alt="left-nav-sidecar-oriented commands"></td>
-        <td align="left" valign="top"><h4>Option 2: Directing Command Output to the Sidecar</h4><p>Kui presents structural information in a top-nav sidecar. You can piece out and organize information into multiple tabs and navigate between them.</p><p><a href="https://github.com/IBM/kui/blob/master/docs/example/plugin-example/src/commands/hello-sidecat.ts#L20-L35">Source</a></p></td>
+        <td align="left" valign="top"><h4>Option 2: Directing Command Output to the Sidecar</h4><p>Your commands can fetch structured information, organize it into one or more tabs. Kui presents tab-structured content in the <a href="https://github.com/IBM/kui/blob/master/plugins/plugin-client-common/src/components/Sidecar/TopNavSidecar.tsx">TopNavSidecar</a>.</p><p><a href="https://github.com/IBM/kui/blob/master/docs/example/plugin-example/src/commands/hello-sidecat.ts#L20-L35">Source</a></p></td>
     </tr>
     <tr>
         <td align="left" valign="top"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-catnav.jpg" alt="left-nav-sidecar-oriented commands"></td>
-        <td align="left" valign="top"><h4>Option 3: Directing Command Output to the Navigational Sidecar</h4><p>Left-nav sidecar is a variant of the top-nav sidecar. It contains secondary navigation and optimizes for hierarchical information that has different contexts.</p><p><a href="https://github.com/IBM/kui/blob/master/docs/example/plugin-example/src/commands/hello-catnav.ts#L20-L58">Source</a></p></td>
+        <td align="left" valign="top"><h4>Option 3: Directing Command Output to the Navigational Sidecar</h4><p>Top tabs are a useful organizing structure, but are limited to one level of organization. The <a href="https://github.com/IBM/kui/blob/master/plugins/plugin-client-common/src/components/Sidecar/LeftNavSidecar.tsx">LeftNavSidecar</a> is a Sidecar variant that optimizes layout for a hierarchical presentation. By default, the LeftNavSidecar presents itself with a narrower sidecar than the TopNavSidecar.</p><p><a href="https://github.com/IBM/kui/blob/master/docs/example/plugin-example/src/commands/hello-catnav.ts#L20-L58">Source</a></p></td>
     </tr>
     <tr>
         <td align="left" valign="top"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-status-stripe.gif" alt="status-stripe-widgets"></td>
