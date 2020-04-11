@@ -29,6 +29,7 @@ Currently, there are four ways to enhance Kui:
         <td align="left" valign="top" width="450px"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-status-stripe.gif" alt="status-stripe-widgets"></td>    </tr>
 </table>
 
-# Advanced Topics
+# Next Steps
 
-- [How do I build and deploy a production release?](https://github.com/IBM/kui/wiki/Building-for-Production) You may build and distribute your own version of Kui as either a set of double-clickable platform-local applications, or as a hosted service.
+- Customize the overall layout of the UI. [Coming Soon]. For the first three enhancement options, this is an optional step. Only consider this if you have a need to customize the layout of the client.
+- [Build and deploy a production release](https://github.com/IBM/kui/wiki/Building-for-Production). You may build and distribute your own version of Kui as either a set of double-clickable platform-local applications, or as a hosted service.
