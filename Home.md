@@ -12,7 +12,7 @@ To verify your installation, try `npm run open`. You should see a Kui window ope
 
 # Approaches for Enhancing Kui
 
-Currently, there are five ways to enhance Kui:
+Currently, there are four ways to enhance Kui:
 
 <table align="center">
     <tr>
@@ -25,11 +25,11 @@ Currently, there are five ways to enhance Kui:
         <td align="left" valign="top"><h4>Option 3: Directing Command Output to the Alternate Sidecar</h4><p>The <a href="https://github.com/IBM/kui/blob/master/plugins/plugin-client-common/src/components/Sidecar/LeftNavSidecar.tsx">LeftNavSidecar</a> is a Sidecar variant that optimizes layout for a hierarchical presentation. It also uses a narrower sidecar than the TopNavSidecar.</p><p><a href="https://github.com/IBM/kui/blob/master/docs/example/plugin-example/src/commands/hello-catnav.ts#L20-L58">Source</a></p></td>
         <td align="left" valign="top" width="450px"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-catnav.jpg" alt="left-nav-sidecar-oriented commands"></td>    </tr>
     <tr>
-        <td align="left" valign="top"><h4>Option 4: Status Stripe Widgets</h4>The Kui <a href="https://github.com/IBM/kui/tree/master/plugins/plugin-client-common/src/components/StatusStripe">StatusStripe</a> is the row of buttons at the bottom of the window. You may add buttons or small utilization or status indicators. This image shows two widgets that, when clicked, execute a terminal command.</td>
-        <td align="left" valign="top" width="450px"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-status-stripe.gif" alt="status-stripe-widgets"></td>    </tr>
-    <tr>
-        <td align="left" valign="top"><h4>Option 5: Custom Layout</h4>You may also choose to craft a custom layout of the core Kui view components. This image shows the custom layout used to suport Kui in <a href="https://github.com/IBM/kui/blob/master/plugins/plugin-client-common/src/components/Popup.tsx">Popup</a> mode. Note how this client does not include a UI for switching tabs, places the command input as a StatusStripe widget, and uses the Terminal only for presenting command output.</td>
+        <td align="left" valign="top"><h4>Option 4a: Custom Component Layout</h4>You may also choose to craft a custom layout of the core Kui view components. This image shows the custom layout used to suport Kui in <a href="https://github.com/IBM/kui/blob/master/plugins/plugin-client-common/src/components/Popup.tsx">Popup</a> mode. Note how this client does not include a UI for switching tabs, places the command input as a StatusStripe widget, and uses the Terminal only for presenting command output.</td>
         <td align="left" valign="top" width="450px"><img src="https://lh3.googleusercontent.com/T4mAdruK_MPbmDfrWPwGcSAJlp2bLWrd38gOyBYd4YvPbF3r1QrAKSHZW7oUX-vjChIhLlzh40sdyDPJyKm3y69vlGaFQumUS1VrzlfMynTn3qAu0EAcn9xLvuhJGHVAV2eNd_NH_jI4Y4Mo0keDDS8W0OnRFUVEgLqo7Ifcsvv_keedieaYKAkzI9mcC8V5mS4JoZ9Xp9dZQ8kyOZVuTdkXgRYH4ZJfo2jyuOng1e4WtklnLw0PGrMhGv8Jca84g7JQpGI_3EtdYXtUC881BpqvimUU0NQehFi8b9KeLHjAPN4jvCalVoB14HuwAGkzYiMdg8DhrRTJC6lDRSK_b1xkJ0cqwhLpa7_DOwBTkR1O_QOH7vs3hvQzcsrPfpmwtvwO4jgBxrP3FMQ-Fa-VXp3Ogz56LgWX-ZqH6oukZLbdZhXBWeLSt71Quhr8M0sqKLFhl2l6KjCpqJY4PI0nWVJKqtQDsniHz09Aec5jZAQD6-w1ISTR-QkM5hfZz396CGTVcaHE2o6piIiI7aE_2SGFoYjiheqzr8gfVUHcb8ZFnJ4zRunyWutDNPiMbpqRdmV-W0iwgVDQveys3_361PG6G2xowqVvoq_jYdWQgDkBTkFKbHudceVIIqGz2kT3gyvjMRtFLbUeUQe22Mm0FTPAIGyYb8HqvLnhzbt2N2_n3oYMAe1ZPdvBZVqAu2g=w800-h555-no" alt="status-stripe-widgets"></td>    </tr>
+    <tr>
+        <td align="left" valign="top"><h4>Option 4b: Status Stripe Widgets</h4>The default <a href="https://github.com/IBM/kui/blob/master/plugins/plugin-client-common/src/components/Kui.tsx"><code>&lt;Kui/&gt;</code></a> React component allows for some enhancements without going fully custom. Using it, you may add widgets to the <a href="https://github.com/IBM/kui/tree/master/plugins/plugin-client-common/src/components/StatusStripe">StatusStripe</a> &mdash; the row of buttons at the bottom of the window. You may add buttons or small utilization or status indicators, without otherwise rearranging the components. This image shows two widgets that, when clicked, execute a terminal command.</td>
+        <td align="left" valign="top" width="450px"><img src="https://github.com/myan9/kui/blob/wiki_image/docs/example/images/hello-status-stripe.gif" alt="status-stripe-widgets"></td>    </tr>
 </table>
 
 # Next Steps
