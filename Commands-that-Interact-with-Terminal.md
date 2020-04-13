@@ -36,7 +36,7 @@ export const printTable = (): Table => ({
 ## Command Routing and Registration
  Kui command routing and registration is similar to [Express](https://expressjs.com) routing. You register your command handler by identifying the name of the command that will trigger the handler.
 
-For example, if you wish Kui to respond the command-line `hello world` using the command handler above that returns a string `"Hello!"`, you would register the command handler in your plugin.ts. Kui will automatically scan your source code for that file and process it to register your command handlers.
+For example, if you wish Kui to respond to the command-line `hello world` using the command handler above that returns a string `"Hello!"`, you would register the command handler in your plugin.ts. Kui will automatically scan your source code for that file and process it to register your command handlers.
 
 
 
