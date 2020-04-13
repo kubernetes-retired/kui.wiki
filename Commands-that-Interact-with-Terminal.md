@@ -44,7 +44,7 @@ For example, if you wish Kui to respond to the command-line `hello world` using 
 import { Registrar } from '@kui-shell/core'
 import { printString } from './controller/hello'
 
-export default async (register: Registrar) => {
-  register.listen('/hello/world', printString)
+export default async (kui: Registrar) => {
+  kui.listen('/hello/world', printString)
 }
 ```
