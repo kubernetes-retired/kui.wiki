@@ -1,0 +1,51 @@
+# Commands that Interact with Terminal
+
+You can think of Kui commands as [Express](https://expressjs.com) Routes. You need to tell Kui two things. First, you need to implement handler. Second, you need to map the handler to a route, in this case, the command-line strings. In particular, just as express endpoints return dom model, Kui commands return data model as opposed to view.
+
+- [Command Handler and Response](##Command-Handler-and-Response)
+- [Command Routing and Registration](##Command-Routing-and-Registration)
+
+## Command Handler and Response
+
+Commands interacting with terminal will respond with the following data types: string, boolean and [Table](). More complex data types can be presented in custom views, see [Commands that Interact with Views](). 
+
+#### Option 1: Return a string to terminal
+```typescript
+export const printString = () => 'Hello!'
+```
+
+#### Option 2: Return a boolean to terminal
+```typescript
+export const printOK = () => true
+```
+
+#### Option 3: Return a Table to terminal
+To render a table in terminal, your command handler will return a [Table]() model. Kui then visualizes the table for you using a built-in view. This built-in view uses the [Carbon Components](https://www.carbondesignsystem.com) library. Here's an example of returning a 2x2 Table:
+
+```typescript
+import { Table } from '@kui-shell/core'
+
+export const printTable = (): Table => ({
+  header: { name: 'Column1', attributes: [{ value: 'Column2' }]},
+  body: [
+    { name: 'Row1Column1', attributes: [{ value: 'Row1Column2' }]},
+    { name: 'Row2Column1', attributes: [{ value: 'Row2Column2' }]}
+  ]
+})
+```
+
+## Command Routing and Registration
+ Kui command routing and registration is similar to [Express](https://expressjs.com) routing. You register your command handler by identifying the name of the command that will trigger the handler.
+
+For example, if you wish Kui to respond the command-line `hello world` using the command handler above that returns a string `"Hello!"`, you would register the command handler in your plugin.ts. Kui will automatically scan your source code for that file and process it to register your command handlers.
+
+
+
+```typescript
+import { Registrar } from '@kui-shell/core'
+import { printString } from './controller/hello'
+
+export default async (register: Registrar) => {
+  register.listen('/hello/world', printString)
+}
+```
