@@ -1,4 +1,3 @@
-# Commands that Interact with Terminal
 
 You can think of Kui commands as [Express](https://expressjs.com) Routes. You need to tell Kui two things. First, you need to implement handler. Second, you need to map the handler to a route, in this case, the command-line strings. In particular, just as express endpoints return dom model, Kui commands return data model as opposed to view.
 
