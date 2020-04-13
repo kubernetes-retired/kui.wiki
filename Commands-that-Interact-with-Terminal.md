@@ -1,5 +1,5 @@
 
-You can think of Kui commands as [Express](https://expressjs.com) Routes. As with Express, you need to tell Kui two things. First, you need to implement a command handler. Second, you need to map that handler to a route --- in the case of Kui, assigning a command-line strings to a particular command handler. More so, just as express endpoints return a data model (to be rendered subsequently into some view in the browser), Kui commands also return a data model as opposed to a view.
+You can think of Kui commands as [Express](https://expressjs.com) Routes. As with Express, you need to tell Kui two things. First, you need to implement a command handler. Second, you need to map that handler to a route. In the case of Kui, this entails assigning a command-line strings to a particular command handler. More so, just as express endpoints return a data model (to be rendered subsequently into some view in the browser), Kui commands also return a data model as opposed to a view.
 
 - [Command Handler and Response](##Command-Handler-and-Response)
 - [Command Routing and Registration](##Command-Routing-and-Registration)
