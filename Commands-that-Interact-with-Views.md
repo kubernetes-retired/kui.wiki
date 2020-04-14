@@ -22,7 +22,7 @@ TopNavSidecar is optimal to present tab-structured content. The UI of TopNavSide
 
 ### Command Response
 
-When a command execution completes, Kui EventBus will broadcast the command response. If the command response type is [MultiModalResponse](), Kui will open the TopNavSidecar and present the command response.
+When a command execution completes, Kui EventBus will broadcast the command response. If the command response type is [MultiModalResponse](https://github.com/IBM/kui/blob/master/packages/core/src/models/mmr/types.ts), Kui will open the TopNavSidecar and present it.
 
 
 #### Example of MultiModalResponse
