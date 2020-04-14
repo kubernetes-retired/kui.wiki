@@ -34,19 +34,19 @@ import { MultiModalResponse } from '@kui-shell/core'
 const printCatInTopNavSidecar = (): MultiModalResponse => {
   kind: 'American Shorthair', // shown in the image labeled A
   metadata: {
-     name: 'tumble', 
-     namespace: 'orange cat' 
-  }, // shown in A
+     name: 'tumble', // shown in A
+     namespace: 'orange cat' // shown in A
+  }, 
   modes: [
     {
       mode: 'Markdown Tab', // shown in B
-      content:
-        '### Hello!\n #### **Kui** is a platform for enhancing the terminal experience with visualizations.\n\n ![](images/cat.png)',
+      content: 
+        '### Hello!\n #### **Kui** is a platform for enhancing the terminal experience with visualizations.\n\n ![](images/cat.png)', // shown in D
       contentType: 'text/markdown'
     },
     {
       mode: 'React Tab', // shown in B
-      react: reactContent()
+      react: reactContent() // shown in D
     }
   ],
   buttons: [
