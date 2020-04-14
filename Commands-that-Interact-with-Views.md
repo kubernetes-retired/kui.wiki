@@ -3,7 +3,7 @@ In Kui, a View listens for command completion events, and present the models ret
 - [TopNavSidecar](##TopNavSidecar)
 - [LeftNavSidecar](##LeftNavSidecar) (coming soon)
 
-> Comon Soon: Kui also allows you link your custom View with commands executed in the Terminal.
+> Comon Soon: Kui also allows you link a custom View with commands executed in the Terminal.
 
 ## TopNavSidecar
 
