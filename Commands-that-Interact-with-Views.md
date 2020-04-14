@@ -7,7 +7,7 @@ In Kui, a View listens for command completion events, and present the models ret
 
 ## TopNavSidecar
 
-The TopNavSidecar is designed to present tab-structured content. It allows commands to fetch data, and present the information spread across one or more tabs. It also allows for the view to be given a multi-part title, and to have buttons associated with the viewing of the fetched data.
+The TopNavSidecar is designed to present tab-structured content. It allows commands to fetch data, parcel the data into one or more tabs, and then pass this model on for subsequent rendering in the TopNavSidecar view. It also allows for the view to be given a multi-part title, and to have buttons that can operate on the resource represented by this data.
 
 - [Basic Layout](###Basic-Layout)
 - [Commands Response](###Command-Response)
