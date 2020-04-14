@@ -1,14 +1,20 @@
-Kui Views can listen to command response and present them. Currently, Kui has three built-in Views: [`Terminal`](https://github.com/IBM/kui/wiki/Commands-that-Interact-with-Terminal), `TopNavSidecar` and `LeftNavSidecar`. Kui also allows you to create custom views to link View with Terminal. This page focuses on the two built-in Sidecar Views. 
+In Kui, a View listens for command completion events, and present the models returned by those commands. Currently, Kui has three built-in Views: [`Terminal`](https://github.com/IBM/kui/wiki/Commands-that-Interact-with-Terminal), `TopNavSidecar` and `LeftNavSidecar`. This page focuses on the two built-in Sidecar Views.
 
 - [TopNavSidecar](##TopNavSidecar)
 - [LeftNavSidecar](##LeftNavSidecar) (coming soon)
 
+> Comon Soon: Kui also allows you link your own custom View with commands executed in the Terminal.
+
 ## TopNavSidecar
+
+The TopNavSidecar is designed to present tab-structured content. It allows commands to fetch data, and present the information spread across one or more tabs. It also allows for the view to be given a multi-part title, and to have buttons associated with the viewing of the fetched data.
+
 - [Basic Layout](###Basic-Layout)
 - [Commands Response](###Command-Response)
 
 ### Basic Layout
-TopNavSidecar is optimal to present tab-structured content. The UI of TopNavSidecar is divided into three areas:
+
+The UI of TopNavSidecar is divided into three areas:
 
 - **Title Bar**: Displays the kind and descriptive metadata of the resource with [Breadcrumb](https://www.carbondesignsystem.com/components/breadcrumb/code). The Breadcrumb item may have onclick handler, which allows you to quickly browse resources in related contexts. 
 - **Tab**: Allows you to switch between different views.    
@@ -22,15 +28,18 @@ TopNavSidecar is optimal to present tab-structured content. The UI of TopNavSide
 
 ### Command Response
 
-When a command execution completes, Kui EventBus will broadcast the command response. If the command response type is [MultiModalResponse](https://github.com/IBM/kui/blob/master/packages/core/src/models/mmr/types.ts), Kui will open the TopNavSidecar and present it.
+When a command execution completes, Kui will broadcast an even that signifies and describes the command response. The TopNavSidecar listens for command responses of type [`MultiModalResponse`](https://github.com/IBM/kui/blob/master/packages/core/src/models/mmr/types.ts), and renders them.
 
+> Coming Soon: Using the Kui EventBus
 
 #### Example of MultiModalResponse
 
 
 ```typescript
 import { MultiModalResponse } from '@kui-shell/core'
-const printCatInTopNavSidecar = (): MultiModalResponse => {
+
+/** A no-argument Command Handler */
+function printCatInTopNavSidecar(): MultiModalResponse {
   kind: 'American Shorthair', // shown in the image labeled A
   metadata: {
      name: 'tumble', // shown in A
@@ -55,4 +64,4 @@ const printCatInTopNavSidecar = (): MultiModalResponse => {
 
 ```
 
-In the example above, `printCatInTopNavSidecar` is a command handler which can be routed to a command-line string. Read [previous section](https://github.com/IBM/kui/wiki/Commands-that-Interact-with-Terminal#command-handler-and-response) for details.
+In this example code, `printCatInTopNavSidecar` is a Kui Command Handler that happens to take no argument. For more information on Command Handlers, how they can take required and optional parameters, and how to link your handler to a particular command-line string, consult the [Kui Command Documentation](https://github.com/IBM/kui/wiki/Commands-that-Interact-with-Terminal#command-handler-and-response).
