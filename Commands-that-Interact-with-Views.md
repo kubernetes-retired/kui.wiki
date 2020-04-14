@@ -30,7 +30,6 @@ When a command execution completes, Kui EventBus will broadcast the command resp
 
 ```typescript
 import { MultiModalResponse } from '@kui-shell/core'
-
 const printCatInTopNavSidecar = (): MultiModalResponse => {
   kind: 'American Shorthair', // shown in the image labeled A
   metadata: {
@@ -40,8 +39,7 @@ const printCatInTopNavSidecar = (): MultiModalResponse => {
   modes: [
     {
       mode: 'Markdown Tab', // shown in B
-      content: 
-        '### Hello!\n #### **Kui** is a platform for enhancing the terminal experience with visualizations.\n\n ![](images/cat.png)', // shown in D
+      content: markdownContent, // shown in D
       contentType: 'text/markdown'
     },
     {
@@ -54,6 +52,7 @@ const printCatInTopNavSidecar = (): MultiModalResponse => {
     { mode: 'catnav', command: 'hello catnav', kind: 'drilldown' } // shown in C
   ]
 }
+
 ```
 
 In the example above, `printCatInTopNavSidecar` is a command handler which can be routed to a command-line string. Read [previous section](https://github.com/IBM/kui/wiki/Commands-that-Interact-with-Terminal#command-handler-and-response) for details.
