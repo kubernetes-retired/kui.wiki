@@ -6,7 +6,7 @@ You can think of Kui commands as [Express](https://expressjs.com) Routes. As wit
 
 ## Command Handler and Response
 
-Commands interacting with terminal will respond with the following data types: string, boolean and [Table](). More complex data types can be presented in custom views, see [Commands that Interact with Views](). 
+If your command handler returns one the following data types, it will be rendered in the Kui Terminal view: `string`, `boolean`, and [`Table`](). More complex data types can be presented in custom views, see [Commands that Interact with Views](). For example, Kui includes a Sidecar view component, some examples of which are shown on the [top page](https://github.com/IBM/kui/wiki/).
 
 #### Option 1: Return a string to terminal
 ```typescript
