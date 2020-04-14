@@ -50,3 +50,7 @@ export default async (kui: Registrar) => {
 ```
 
 If you place this source code in a file named `plugin.ts`, Kui will automatically scan your source code to locate it, and then automatically process its registrations.
+
+## Code Layout
+
+[Coming Soon]
