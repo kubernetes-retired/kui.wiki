@@ -64,4 +64,4 @@ function printCatInTopNavSidecar(): MultiModalResponse {
 
 ```
 
-In this example code, `printCatInTopNavSidecar` is a Kui Command Handler that happens to take no argument. For more information on Command Handlers, how they can take required and optional parameters, and how to link your handler to a particular command-line string, consult the [Kui Command Documentation](https://github.com/IBM/kui/wiki/Commands-that-Interact-with-Terminal#command-handler-and-response).
+In this example code, `printCatInTopNavSidecar` is a Kui Command Handler that happens to take no arguments. For more information on Command Handlers, how they can consume required and optional parameters, and how to link your handler to a particular command-line string, consult the [Kui Command Documentation](https://github.com/IBM/kui/wiki/Commands-that-Interact-with-Terminal#command-handler-and-response).
