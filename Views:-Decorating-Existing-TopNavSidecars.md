@@ -4,7 +4,7 @@ In Kui, a plugin can register a mapping from subsets of resource types to view d
 
 # Mode Registration
 
-A plugin can register modes. A **Mode Registration** is a filter `when`, which identifies the subset of resources that this mode should decorate, and a [**Mode**](https://github.com/IBM/kui/wiki/Resources#modes) definition.
+A plugin can register modes. A **Mode Registration** is a filter `when`, which identifies the subset of resources that this mode should decorate, and a [**Mode**](https://github.com/IBM/kui/wiki/View:-TopNavSidecar#example-of-multimodalresponse) definition.
 
 ## Example
 
