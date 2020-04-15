@@ -23,7 +23,7 @@ The UI of TopNavSidecar is divided into three areas:
     - **Content**: The main area to view your resource. You can also edit your files with the built-in [Monaco Editor](https://microsoft.github.io/monaco-editor/) support of Kui. 
 
 
-![](https://github.com/myan9/kui/blob/wiki_image/docs/example/images/yaml-tab3.png?raw=true)
+![](https://github.com/myan9/kui/blob/wiki_image/docs/example/images/yaml-tab5.png?raw=true)
 
 
 ### Command Response
