@@ -1,7 +1,7 @@
 In Kui, a View listens for command completion events, and present the models returned by those commands. Currently, Kui has three built-in Views: [`Terminal`](https://github.com/IBM/kui/wiki/Commands-that-Interact-with-Terminal), `TopNavSidecar` and `LeftNavSidecar`. This page focuses on the two built-in Sidecar Views.
 
-- [TopNavSidecar](https://github.com/IBM/kui/wiki/Commands-that-Interact-with-Sidecar#topnavsidecar)
-- [LeftNavSidecar](https://github.com/IBM/kui/wiki/Commands-that-Interact-with-Sidecar#leftnavsidecar)
+- [TopNavSidecar](#topnavsidecar)
+- [LeftNavSidecar](#leftnavsidecar)
 
 > Comon Soon: Kui also allows you link a custom View with commands executed in the Terminal.
 
@@ -9,8 +9,8 @@ In Kui, a View listens for command completion events, and present the models ret
 
 The TopNavSidecar is designed to present tab-structured content. It allows commands to fetch data, parcel the data into one or more tabs, and then pass this model on for subsequent rendering in the TopNavSidecar view. It also allows for the view to be given a multi-part title, and to have buttons that can operate on the resource represented by this data.
 
-- [Basic Layout](###Basic-Layout-of-TopNavSidecar)
-- [Commands Response](###Command-Response-of-TopNavSidecar)
+- [Basic Layout](#basic-layout-of-leftnavsidecar)
+- [Commands Response](#command-response-of-topnavsidecar)
 
 ### Basic Layout of TopNavSidecar
 
@@ -74,8 +74,8 @@ In this example code, `printCatInTopNavSidecar` is a Kui Command Handler that ha
 ## LeftNavSidecar
 The LeftNavSidecar is a Sidecar variant that optimizes layout for a hierarchical presentation. Just as [TopNavSidecar]() allows commands to fetch data and parcel the data into tabs, LeftNavSidecar allows commands to parcel the data into one or more menus, and then pass this model on for subsequent rendering in the LeftNavSidecar view.
 
-- [Basic Layout](###Basic-Layout-of-LeftnavSidecar)
-- [Commands Response](###Command-Response-of-LeftnavSidecar)
+- [Basic Layout](#basic-layout-of-leftnavsidecar)
+- [Commands Response](#command-response-of-leftnavsidecar)
 
 ### Basic Layout of LeftNavSidecar
 
