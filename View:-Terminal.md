@@ -10,7 +10,7 @@ The UI of Terminal is divided into `Command Blocks`. Each of the Command Block c
 ![](https://github.com/myan9/kui/blob/wiki_image/docs/example/images/terminal2.png?raw=true)
 
 ## Command Response
-If your command handler returns one the following data types, it will be rendered in the Kui Terminal view: `string`, `boolean`, and [`Table`](). More complex data types can be presented in custom views, see [Commands that Interact with Views](). For example, Kui includes a Sidecar view component, some examples of which are shown on the [top page](https://github.com/IBM/kui/wiki/). This page focuses on command handlers that are intended to be presented in the Terminal.
+If your command handler returns one the following data types, it will be rendered in the Kui Terminal view: `string`, `boolean`, and [`Table`](https://github.com/IBM/kui/blob/master/packages/core/src/webapp/models/table.ts). More complex data types can be presented in custom views, see [Commands that Interact with Views](). For example, Kui includes a Sidecar view component, some examples of which are shown on the [top page](https://github.com/IBM/kui/wiki/). This page focuses on command handlers that are intended to be presented in the Terminal.
 
 #### Option 1: Return a string to terminal
 ```typescript
@@ -23,7 +23,7 @@ export const printOK = () => true
 ```
 
 #### Option 3: Return a Table to terminal
-To render a table in terminal, your command handler will return a [Table]() model. Kui then visualizes the table for you using a built-in view. This built-in view uses the [Carbon Components](https://www.carbondesignsystem.com) library. Here's an example of returning a 2x2 Table:
+To render a table in terminal, your command handler will return a [Table](https://github.com/IBM/kui/blob/master/packages/core/src/webapp/models/table.ts) model. Kui then visualizes the table for you using a built-in view. This built-in view uses the [Carbon Components](https://www.carbondesignsystem.com) library. Here's an example of returning a 2x2 Table:
 
 ```typescript
 import { Table } from '@kui-shell/core'
