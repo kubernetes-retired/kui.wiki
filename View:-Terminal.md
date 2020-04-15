@@ -37,3 +37,5 @@ export const printTable = (): Table => ({
   ]
 })
 ```
+
+In this example code, `printString`, `printOK` and `printTable` are Kui Command Handlers that happen to take no arguments. For more information on Command Handlers, how they can consume required and optional parameters, and how to link your handler to a particular command-line string, consult the [Kui Command Documentation](https://github.com/IBM/kui/wiki/Commands#command-handler-and-response).
