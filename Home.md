@@ -4,8 +4,7 @@ First clone and build the code, and initiate a watcher. The watcher will recompi
 
 ```sh
 git clone git@github.com:IBM/kui.git
-cd kui && npm ci
-npm run watch
+cd kui && npm ci && npm start
 ```
 
 To verify your installation, try `npm run open`. You should see a Kui window open and present you with a prompt. Issue a command, such as `ls`, and click on the links in the table. Clicking on a JSON or YAML file should display the contents in an editor in the Kui **Sidecar**.
