@@ -8,18 +8,18 @@ A plugin can register modes. A **Mode Registration** is a filter `when`, which i
 
 ## Example
 
-We would like to enhance an existing plugin with an additional mode. The [kubeui plugin](https://github.com/kui-shell/plugin-kubeui) already enhances Kui with commands that fetch Kubernetes resources. It also [exports a programmatic API](https://github.com/IBM/kui/wiki/_Advanced#providing-apis-to-other-plugins) that we can leverage.
+We would like to enhance an existing plugin with an additional mode. The [kubectl plugin](https://github.com/IBM/kui/tree/master/plugins/plugin-kubectl) enhances Kui with commands that fetch Kubernetes resources. It also exports a programmatic API that we can leverage.
 
 In this example, we will add a view mode that 1) extracts the last applied configuration, an annotation which is stored as JSON, and 2) presents this information as a YAML-formatted view.
 
 ```typescript
 // here we use the core Kui API:
-import { registerMode } from '@kui-shell/core/api/registrars'
+import { Registrar } from '@kui-shell/core'
 
 // and here we use the API exported by the kubeui plugin:
-import { KubeResource, isKubeResource } from '@kui-shell/plugin-kubeui'
+import { KubeResource, isKubeResource } from '@kui-shell/plugin-kubectl'
 
-/** the magic annotation key */
+/** the last applied annotation key */
 const key = 'kubectl.kubernetes.io/last-applied-configuration'
 
 /** the when filter definition */
@@ -42,12 +42,10 @@ const lastApplied = {
 }
 
 /** the default export that registers our mode */
-export default () => {
-  registerMode({
+export default (registrar: Registrar) => {
+  registrar.registerMode({
     when: hasLastApplied, // <-- the filter part
     mode: lastApplied     // <-- the view part
   })
 }
 ```
-
-*Next Step*: I am ready to start coding! Learn more about [the edit-debug loop](https://github.com/IBM/kui/wiki/The-Edit-Debug-Loop)
