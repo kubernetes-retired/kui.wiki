@@ -1,4 +1,4 @@
-In Kui, a View listens for command completion events, and present the models returned by those commands. Currently, Kui has three built-in Views: 
+In Kui, a View listens for command completion events, and presents the models returned by those commands. Currently, Kui has three built-in Views: 
 - [`Terminal`](https://github.com/IBM/kui/wiki/Commands-that-Interact-with-Terminal)
 - [`TopNavSidecar`](https://github.com/IBM/kui/wiki/View:-TopNavSidecar)
 - [`LeftNavSidecar`](https://github.com/IBM/kui/wiki/View:-LeftNavSidecar)
