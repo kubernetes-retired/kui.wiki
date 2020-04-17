@@ -8,5 +8,3 @@ Kui allows you to divide your code logic into **commands that return a data mode
 | Step 1 | consult [this](https://github.com/IBM/kui/wiki/Commands#command-routing-and-registration) to figure how to write command handler| consult [this](https://github.com/IBM/kui/wiki/Views:-Decorating-Existing-TopNavSidecars#mode-registration) to figure how to decorate model |
 | Step 2 | place that code into [plugin-skeleton/src/plugin.ts](https://github.com/IBM/kui/blob/master/plugins/plugin-skeleton/src/plugin.ts) | place that code into [plugin-skeleton/src/preload.ts](https://github.com/IBM/kui/blob/master/plugins/plugin-skeleton/src/preload.ts) |
 | Step 3 | re-run `npm start` from the top-level of Kui |  |
-
-For example, hello
