@@ -49,3 +49,7 @@ export default (registrar: Registrar) => {
   })
 }
 ```
+
+## Next Steps
+
+- Read [Kui Code Layout](https://github.com/IBM/kui/wiki/Code-Layout.md) to figure out where to put your code.
