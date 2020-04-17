@@ -10,7 +10,7 @@ The UI of Terminal is divided into `Command Blocks`. Each of the Command Block c
 ![](https://github.com/myan9/kui/blob/wiki_image/docs/example/images/terminal2.png?raw=true)
 
 ## Command Response
-If your command handler returns one the following data types, it will be rendered in the Kui Terminal view: `string`, `boolean`, and [`Table`](https://github.com/IBM/kui/blob/master/packages/core/src/webapp/models/table.ts). More complex data types can be presented in custom views, see [Commands that Interact with Views](). For example, Kui includes a Sidecar view component, some examples of which are shown on the [top page](https://github.com/IBM/kui/wiki/). This page focuses on command handlers that are intended to be presented in the Terminal.
+If your command handler returns one the following data types, it will be rendered in the Kui Terminal view: `string`, `boolean`, and [`Table`](https://github.com/IBM/kui/blob/master/packages/core/src/webapp/models/table.ts). More complex data types can be presented in custom views, see [TopNavSidecar](https://github.com/IBM/kui/wiki/View:-TopNavSidecar) and [LeftNavSidecar](https://github.com/IBM/kui/wiki/View:-LeftNavSidecar). For example, Kui includes a Sidecar view component, some examples of which are shown on the [top page](https://github.com/IBM/kui/wiki/). This page focuses on command handlers that are intended to be presented in the Terminal.
 
 #### Option 1: Return a string to terminal
 ```typescript
