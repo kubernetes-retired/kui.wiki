@@ -1,6 +1,6 @@
 Kui allows you to divide your code logic into **commands that return a data model**, such as `kubectl get pods` fetches data and returns a pods resource model, versus **decorating model returned by existing commands**. This section covers where to place your code:
 
-### Option 1: Prototype your code with plugin-skeleton 
+### Option 1: prototype your code with plugin-skeleton 
 
 
 |   | I want to add commands that return model | I want to decorate model that returned by existing commands |
