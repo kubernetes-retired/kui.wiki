@@ -51,6 +51,6 @@ export default async (kui: Registrar) => {
 
 If you place this source code in a file named `plugin.ts`, Kui will automatically scan your source code to locate it, and then automatically process its registrations.
 
-## Code Layout
+## Next Steps
 
-[Coming Soon]
+- Consult [Code Layout](https://github.com/IBM/kui/wiki/Code-Layout.md) to figure out where to put your code. 
