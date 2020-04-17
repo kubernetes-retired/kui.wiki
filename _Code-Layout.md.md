@@ -1,4 +1,4 @@
-Kui allows you to divide your code into **commands that produce resources** versus **view-decorating logic**. This can lead to better code quality, and also allows the two aspects of logic to be hosted by different plugins. This section covers where to register your new commands and views.
+Kui allows you to divide your code into **commands that produce resources** versus **view-decorating logic**. This can lead to better code quality, and also allows the two aspects of logic to be hosted by different plugins. This section covers where to register the two.
 
 
 |   | Commands that Produce Resources | View Decorations |
