@@ -1,8 +1,12 @@
-Kui allows you to divide your code into **commands that produce resources** versus **view-decorating logic**. This can lead to better code quality, and also allows the two aspects of logic to be hosted by different plugins. This section covers where to register the two.
+Kui allows you to divide your code logic into **commands that return a data model**, such as `kubectl get pods` fetches data and returns a pods resource model, versus **decorating model returned by existing commands**. This section covers where to place your code:
+
+### Option 1: Prototype your code with plugin-skeleton 
 
 
-|   | Commands that Produce Resources | View Decorations |
-|:--:|:------------------------------------:|:-----------:|
-| Step 1 | [Implement your command handlers](https://github.com/IBM/kui/wiki/Commands#command-handler-and-response) and put them into [src/]() | [Implement your views](https://github.com/IBM/kui/wiki/Views:-Decorating-Existing-TopNavSidecars#mode-registration) and then put them into [src/]() |
-| Step 2 | [Route and register your command](https://github.com/IBM/kui/wiki/Commands#command-routing-and-registration) in [plugin.ts]() | Put your registration in [preload.ts]() |
-| Step 3| Run `npm start` from the top-level of Kui | 
+|   | I want to write commands that return model | I want to decorate model that returned by existing commands |
+|:--:|:------------------------------------|:-----------:|
+| Step 1 | consult [this](https://github.com/IBM/kui/wiki/Commands#command-routing-and-registration) to figure how to write command handler| consult [this](https://github.com/IBM/kui/wiki/Views:-Decorating-Existing-TopNavSidecars#mode-registration) to figure how to decorate model |
+| Step 2 | place that code into [plugin-skeleton/src/plugin.ts](https://github.com/IBM/kui/blob/master/plugins/plugin-skeleton/src/plugin.ts) | place that code into [plugin-skeleton/src/preload.ts](https://github.com/IBM/kui/blob/master/plugins/plugin-skeleton/src/preload.ts) |
+| Step 3 | re-run `npm start` from the top-level of Kui |  |
+
+For example, hello
