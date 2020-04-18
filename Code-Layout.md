@@ -14,7 +14,7 @@ Where should you place your code, so that you can shape and debug your enhanceme
 
 If you want to prototype your solution, you may place your code in [plugin-skeleton](https://github.com/IBM/kui/tree/master/plugins/plugin-skeleton).
 
-|   | I want to add a New Command | I want to Decorate models returned by existing commands |
+|   | I want to add a New Command | I want to Decorate models returned by an existing Command |
 |--|--|--|
 | 1) | consult [this](https://github.com/IBM/kui/wiki/Commands#command-routing-and-registration) to figure how to write command handler| consult [this](https://github.com/IBM/kui/wiki/Views:-Decorating-Existing-TopNavSidecars#mode-registration) to figure how to decorate model |
 | 2) | place that code into [plugin-skeleton/src/plugin.ts](https://github.com/IBM/kui/blob/master/plugins/plugin-skeleton/src/plugin.ts) | place that code into [plugin-skeleton/src/preload.ts](https://github.com/IBM/kui/blob/master/plugins/plugin-skeleton/src/preload.ts) |
