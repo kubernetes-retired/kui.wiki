@@ -16,7 +16,7 @@ If you want to prototype your solution, you may place your code in [plugin-skele
 
 |   | I want to add a New Command | I want to Decorate models returned by an existing Command |
 |--|--|--|
-| 1) | consult [this page](https://github.com/IBM/kui/wiki/Commands#command-routing-and-registration) for help with writing your command handler| consult [this page](https://github.com/IBM/kui/wiki/Views:-Decorating-Existing-TopNavSidecars#mode-registration) to figure how to decorate model |
+| 1) | consult [this page](https://github.com/IBM/kui/wiki/Commands#command-routing-and-registration) for help with writing your command handler| consult [this page](https://github.com/IBM/kui/wiki/Views:-Decorating-Existing-TopNavSidecars#mode-registration) for help with model decoration |
 | 2) | place that code into [plugin-skeleton/src/plugin.ts](https://github.com/IBM/kui/blob/master/plugins/plugin-skeleton/src/plugin.ts) | place that code into [plugin-skeleton/src/preload.ts](https://github.com/IBM/kui/blob/master/plugins/plugin-skeleton/src/preload.ts) |
 | 3) | re-run `npm start` from the top-level of Kui |  |
 
